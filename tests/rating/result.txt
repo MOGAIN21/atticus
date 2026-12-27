@@ -1,0 +1,5 @@
+refuse all         accepted 0/71, of those overpaid 0, settled well 0/71 = 0.0%
+refund everything  accepted 71/71, of those overpaid 59, settled well 12/71 = 16.9%
+refund spoiled     accepted 44/71, of those overpaid 0, settled well 44/71 = 62.0%
+AI                 accepted 67/71, of those overpaid 0, settled well 67/71 = 94.4%
+rules              accepted 58/71, of those overpaid 0, settled well 58/71 = 81.7%

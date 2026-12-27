@@ -1,0 +1,16 @@
+[
+  {
+    "id": "r1",
+    "kind": "claim",
+    "spoiled": {
+      "kaju katli box": 3,
+      "mango pickle jar": 1
+    },
+    "accepts": {
+      "resend": false,
+      "part": true,
+      "full": false
+    },
+    "needs": "refund for the spoiled sweets and pickle before tomorrow's puja"
+  }
+]

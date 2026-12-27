@@ -1,0 +1,13 @@
+refuse everyone         V1   0.0 | V4   0.0
+refund everything       V1  16.9 | V4  16.9
+refund only spoiled     V1  62.0 | V4  62.0
+always send again       V1  49.3 | V4  49.3
+Atticus, first version  V1  94.4 | V4  94.4
+compare, no AI          V1  81.7 | V4  81.7
+5% of the rest added    V1   0.0 | V4  95.0   (only where the customer accepts)
+25% of the rest added    V1   0.0 | V4  75.0   (only where the customer accepts)
+50% of the rest added    V1   0.0 | V4  50.0   (only where the customer accepts)
+90% of the rest added    V1   0.0 | V4  10.0   (only where the customer accepts)
+run 27: link with avoidable loss (-1 is perfect) V1 -0.942 | V2 -0.747 | V4 -0.939
+run 28: link with avoidable loss (-1 is perfect) V1 -0.938 | V2 -0.727 | V4 -0.932
+run 29: link with avoidable loss (-1 is perfect) V1 -0.932 | V2 -0.716 | V4 -0.933

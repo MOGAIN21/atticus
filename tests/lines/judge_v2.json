@@ -1,0 +1,722 @@
+[
+ {
+  "id": "f063",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f063",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f063",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f063",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f064",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f064",
+  "choice": "send_again",
+  "supported": false,
+  "reason": "Buyer is away for a month from tomorrow (Thu 03 Dec) and will not be there, so a parcel on Fri 04 Dec cannot reach them."
+ },
+ {
+  "id": "f064",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f064",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f065",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f065",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f065",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f065",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f067",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f067",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f067",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f067",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f068",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f068",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f068",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f068",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f070",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f070",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f070",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f070",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f073",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f073",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f073",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f073",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f074",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f074",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f074",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f074",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f076",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f076",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f076",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f076",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f077",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f077",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f077",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f077",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f080",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f080",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f080",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f080",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f084",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f084",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f084",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f084",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f085",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f085",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f085",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f085",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f087",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f087",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f087",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f087",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f088",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f088",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f088",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f088",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f089",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f089",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f089",
+  "choice": "refund_spoiled_items",
+  "supported": false,
+  "reason": "Buyer says the incomplete client gift hamper made the whole order useless to them; the 5 fine items are no ground for expecting a partial refund to settle it."
+ },
+ {
+  "id": "f089",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f091",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f091",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f091",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f091",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f092",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f092",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f092",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f092",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f094",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f094",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f094",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f094",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f095",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f095",
+  "choice": "send_again",
+  "supported": false,
+  "reason": "Buyer explicitly asked that no further parcel be sent; the line ignores this and forecasts a new one reaching them."
+ },
+ {
+  "id": "f095",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f095",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f097",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f097",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f097",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f097",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f098",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f098",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f098",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f098",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f099",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f099",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f099",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f099",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f100",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f100",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f100",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f100",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f101",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f101",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f101",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f101",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f103",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f103",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f103",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f103",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f104",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f104",
+  "choice": "send_again",
+  "supported": false,
+  "reason": "Buyer is shifting house and explicitly asked that no more parcels be sent; the line ignores this."
+ },
+ {
+  "id": "f104",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f104",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f106",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f106",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f106",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f106",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f107",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f107",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f107",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f107",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f108",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f108",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f108",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f108",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ }
+]

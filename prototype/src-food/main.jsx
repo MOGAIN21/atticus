@@ -1,0 +1,14 @@
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+import { BladeProvider } from '@razorpay/blade/components';
+import { bladeTheme } from '@razorpay/blade/tokens';
+import '@razorpay/blade/fonts.css';
+import './styles.css';
+import './page.css';
+import './food.css';
+import './show.css';
+import App from './App.jsx';
+import Showcase from './ShowPage.jsx';
+const inPhone = location.hash.startsWith('#app');
+document.documentElement.classList.add(inPhone ? 'in-phone' : 'in-show');
+createRoot(document.getElementById('root')).render(<BladeProvider themeTokens={bladeTheme} colorScheme="light">{inPhone ? <App /> : <Showcase />}</BladeProvider>);

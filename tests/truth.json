@@ -1,0 +1,4884 @@
+[
+ {
+  "kind": "toolate",
+  "today": "Tue 08 Dec",
+  "order": {
+   "mango pickle jar": 1,
+   "dry fruit box": 2
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "dry fruit box": 650
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "dry fruit box": 380
+  },
+  "delivery": 80,
+  "arrives": "Fri 11 Dec",
+  "spoiled": {
+   "dry fruit box": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 460,
+   "part": 650,
+   "full": 1650
+  },
+  "step": "part",
+  "past_orders": 3,
+  "past_spend": 2700,
+  "story": "there is a puja at home on Wed 09 Dec and the sweets are the prasad",
+  "damage": "1 of 2 dry fruit box: box burst open, contents spilled in the parcel",
+  "language": "Hinglish",
+  "styles": [
+   "heavy typos and short forms",
+   "very angry"
+  ],
+  "id": "f001",
+  "practice": true
+ },
+ {
+  "kind": "ask",
+  "today": "Sat 28 Nov",
+  "order": {
+   "brownie box": 3,
+   "dry fruit box": 2
+  },
+  "prices": {
+   "brownie box": 400,
+   "dry fruit box": 650
+  },
+  "costs": {
+   "brownie box": 190,
+   "dry fruit box": 380
+  },
+  "delivery": 110,
+  "arrives": "Wed 02 Dec",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "ask",
+  "past_orders": 7,
+  "past_spend": 9800,
+  "story": "says the parcel is in a bad state, gives no details of the items",
+  "damage": "(do not say which items or how many)",
+  "language": "Indian English",
+  "styles": [
+   "includes unrelated numbers (order number, date, amount)",
+   "changes her mind halfway through the message"
+  ],
+  "id": "f002",
+  "practice": true
+ },
+ {
+  "kind": "full",
+  "today": "Mon 30 Nov",
+  "order": {
+   "mango pickle jar": 3,
+   "brownie box": 3
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "brownie box": 400
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "brownie box": 190
+  },
+  "delivery": 150,
+  "arrives": "Wed 02 Dec",
+  "spoiled": {
+   "brownie box": 1,
+   "mango pickle jar": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 490,
+   "part": 750,
+   "full": 2250
+  },
+  "step": "full",
+  "past_orders": 7,
+  "past_spend": 3500,
+  "story": "it was a single wedding gift hamper and the wedding was yesterday, she had to go empty-handed",
+  "damage": "1 of 3 brownie box: melted into one lump; 1 of 3 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Indian English",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "mentions another shop or an older order that is not the problem"
+  ],
+  "id": "f003",
+  "practice": true
+ },
+ {
+  "kind": "toolate",
+  "today": "Fri 11 Dec",
+  "order": {
+   "besan ladoo box": 4,
+   "gulab jamun tin": 2,
+   "brownie box": 1
+  },
+  "prices": {
+   "besan ladoo box": 320,
+   "gulab jamun tin": 280,
+   "brownie box": 400
+  },
+  "costs": {
+   "besan ladoo box": 160,
+   "gulab jamun tin": 140,
+   "brownie box": 190
+  },
+  "delivery": 150,
+  "arrives": "Mon 14 Dec",
+  "spoiled": {
+   "gulab jamun tin": 1,
+   "brownie box": 1,
+   "besan ladoo box": 3
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 960,
+   "part": 1640,
+   "full": 2240
+  },
+  "step": "part",
+  "past_orders": 7,
+  "past_spend": 7700,
+  "story": "she is carrying these to her sister's place on Sun 13 Dec",
+  "damage": "1 of 2 gulab jamun tin: tin dented and syrup leaked out; 1 of 1 brownie box: crushed flat; 3 of 4 besan ladoo box: soaked, box wet through",
+  "language": "Hinglish",
+  "styles": [
+   "heavy typos and short forms",
+   "changes her mind halfway through the message"
+  ],
+  "id": "f004",
+  "practice": true
+ },
+ {
+  "kind": "either",
+  "today": "Thu 03 Dec",
+  "order": {
+   "brownie box": 2,
+   "kaju katli box": 1
+  },
+  "prices": {
+   "brownie box": 400,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "brownie box": 190,
+   "kaju katli box": 230
+  },
+  "delivery": 150,
+  "arrives": "Mon 07 Dec",
+  "spoiled": {
+   "kaju katli box": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 380,
+   "part": 450,
+   "full": 1250
+  },
+  "step": "resend",
+  "past_orders": 3,
+  "past_spend": 2700,
+  "story": "says send again or give money, both are okay",
+  "damage": "1 of 1 kaju katli box: crushed to crumbs",
+  "language": "Hinglish",
+  "styles": [
+   "mentions another shop or an older order that is not the problem",
+   "includes unrelated numbers (order number, date, amount)"
+  ],
+  "id": "f005",
+  "practice": true
+ },
+ {
+  "kind": "want",
+  "today": "Sun 08 Nov",
+  "order": {
+   "gulab jamun tin": 4,
+   "brownie box": 2
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "brownie box": 400
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "brownie box": 190
+  },
+  "delivery": 110,
+  "arrives": "Wed 11 Nov",
+  "spoiled": {
+   "brownie box": 1,
+   "gulab jamun tin": 4
+  },
+  "accepts": {
+   "resend": true,
+   "part": null,
+   "full": true
+  },
+  "cost": {
+   "resend": 860,
+   "part": 1520,
+   "full": 1920
+  },
+  "step": "resend",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "she had finished her old stock and really wants this item",
+  "damage": "1 of 2 brownie box: crushed flat; 4 of 4 gulab jamun tin: tin dented and syrup leaked out",
+  "language": "Indian English",
+  "styles": [
+   "includes unrelated numbers (order number, date, amount)",
+   "corrects a number she gave first"
+  ],
+  "id": "f006",
+  "practice": true
+ },
+ {
+  "kind": "intime",
+  "today": "Fri 20 Nov",
+  "order": {
+   "dry fruit box": 3,
+   "gulab jamun tin": 2
+  },
+  "prices": {
+   "dry fruit box": 650,
+   "gulab jamun tin": 280
+  },
+  "costs": {
+   "dry fruit box": 380,
+   "gulab jamun tin": 140
+  },
+  "delivery": 80,
+  "arrives": "Sat 21 Nov",
+  "spoiled": {
+   "gulab jamun tin": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 220,
+   "part": 280,
+   "full": 2510
+  },
+  "step": "resend",
+  "past_orders": 2,
+  "past_spend": 1800,
+  "story": "she is carrying these to her sister's place on Mon 23 Nov",
+  "damage": "1 of 2 gulab jamun tin: tin dented and syrup leaked out",
+  "language": "Indian English",
+  "styles": [
+   "very angry",
+   "includes unrelated numbers (order number, date, amount)"
+  ],
+  "id": "f007",
+  "practice": true
+ },
+ {
+  "kind": "gone",
+  "today": "Sun 06 Dec",
+  "order": {
+   "besan ladoo box": 2,
+   "namkeen pack": 2
+  },
+  "prices": {
+   "besan ladoo box": 320,
+   "namkeen pack": 180
+  },
+  "costs": {
+   "besan ladoo box": 160,
+   "namkeen pack": 90
+  },
+  "delivery": 150,
+  "arrives": "Tue 08 Dec",
+  "spoiled": {
+   "besan ladoo box": 2
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 470,
+   "part": 640,
+   "full": 1000
+  },
+  "step": "part",
+  "past_orders": 5,
+  "past_spend": 2500,
+  "story": "she already bought a replacement from the local shop",
+  "damage": "2 of 2 besan ladoo box: ladoos broken to powder",
+  "language": "Indian English",
+  "styles": [
+   "quotes what a family member or the delivery person said",
+   "very angry"
+  ],
+  "id": "f008",
+  "practice": true
+ },
+ {
+  "kind": "full",
+  "today": "Sun 22 Nov",
+  "order": {
+   "besan ladoo box": 4,
+   "coconut barfi box": 2
+  },
+  "prices": {
+   "besan ladoo box": 320,
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "besan ladoo box": 160,
+   "coconut barfi box": 175
+  },
+  "delivery": 110,
+  "arrives": "Wed 25 Nov",
+  "spoiled": {
+   "besan ladoo box": 3
+  },
+  "accepts": {
+   "resend": false,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 590,
+   "part": 960,
+   "full": 2000
+  },
+  "step": "full",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "it was a farewell gift for her boss, the farewell is over, she had to buy another full gift",
+  "damage": "3 of 4 besan ladoo box: soaked, box wet through",
+  "language": "Hinglish",
+  "styles": [
+   "mentions another shop or an older order that is not the problem",
+   "corrects a number she gave first"
+  ],
+  "id": "f009",
+  "practice": true
+ },
+ {
+  "kind": "toolate",
+  "today": "Wed 04 Nov",
+  "order": {
+   "namkeen pack": 2,
+   "kaju katli box": 2
+  },
+  "prices": {
+   "namkeen pack": 180,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "namkeen pack": 90,
+   "kaju katli box": 230
+  },
+  "delivery": 150,
+  "arrives": "Sat 07 Nov",
+  "spoiled": {
+   "namkeen pack": 2
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 330,
+   "part": 360,
+   "full": 1260
+  },
+  "step": "part",
+  "past_orders": 7,
+  "past_spend": 4200,
+  "story": "the boxes are for an office party on Fri 06 Nov",
+  "damage": "2 of 2 namkeen pack: pack torn, namkeen soggy",
+  "language": "Indian English",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "very angry"
+  ],
+  "id": "f010",
+  "practice": false
+ },
+ {
+  "kind": "full",
+  "today": "Mon 02 Nov",
+  "order": {
+   "dry fruit box": 3,
+   "besan ladoo box": 4
+  },
+  "prices": {
+   "dry fruit box": 650,
+   "besan ladoo box": 320
+  },
+  "costs": {
+   "dry fruit box": 380,
+   "besan ladoo box": 160
+  },
+  "delivery": 110,
+  "arrives": "Thu 05 Nov",
+  "spoiled": {
+   "dry fruit box": 2,
+   "besan ladoo box": 3
+  },
+  "accepts": {
+   "resend": false,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 1350,
+   "part": 2260,
+   "full": 3230
+  },
+  "step": "full",
+  "past_orders": 5,
+  "past_spend": 7000,
+  "story": "it was a single wedding gift hamper and the wedding was yesterday, she had to go empty-handed",
+  "damage": "2 of 3 dry fruit box: box burst open, contents spilled in the parcel; 3 of 4 besan ladoo box: soaked, box wet through",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "hints at what she needs instead of saying it plainly",
+   "corrects a number she gave first"
+  ],
+  "id": "f011",
+  "practice": false
+ },
+ {
+  "kind": "other",
+  "today": "Sat 21 Nov",
+  "order": {
+   "namkeen pack": 3,
+   "brownie box": 2,
+   "gulab jamun tin": 2
+  },
+  "prices": {
+   "namkeen pack": 180,
+   "brownie box": 400,
+   "gulab jamun tin": 280
+  },
+  "costs": {
+   "namkeen pack": 90,
+   "brownie box": 190,
+   "gulab jamun tin": 140
+  },
+  "delivery": 110,
+  "arrives": "Sun 22 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "seller",
+  "past_orders": 1,
+  "past_spend": 1200,
+  "story": "nothing is damaged; she ordered the brownie box by mistake and wants to return it",
+  "damage": "nothing damaged",
+  "language": "Hinglish",
+  "styles": [
+   "very angry",
+   "changes her mind halfway through the message"
+  ],
+  "id": "f012",
+  "practice": true
+ },
+ {
+  "kind": "gone",
+  "today": "Sun 22 Nov",
+  "order": {
+   "brownie box": 2,
+   "coconut barfi box": 4
+  },
+  "prices": {
+   "brownie box": 400,
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "brownie box": 190,
+   "coconut barfi box": 175
+  },
+  "delivery": 150,
+  "arrives": "Thu 26 Nov",
+  "spoiled": {
+   "brownie box": 2
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 530,
+   "part": 800,
+   "full": 2240
+  },
+  "step": "part",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "she is leaving town tomorrow for a month",
+  "damage": "2 of 2 brownie box: melted into one lump",
+  "language": "Hinglish",
+  "styles": [
+   "quotes what a family member or the delivery person said",
+   "heavy typos and short forms"
+  ],
+  "id": "f013",
+  "practice": true
+ },
+ {
+  "kind": "safety",
+  "today": "Sat 05 Dec",
+  "order": {
+   "mango pickle jar": 1,
+   "brownie box": 3,
+   "dry fruit box": 1
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "brownie box": 400,
+   "dry fruit box": 650
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "brownie box": 190,
+   "dry fruit box": 380
+  },
+  "delivery": 150,
+  "arrives": "Mon 07 Dec",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "safety",
+  "past_orders": 3,
+  "past_spend": 4200,
+  "story": "white and green mould spots on mango pickle jar",
+  "damage": "(only the problem in the story)",
+  "language": "Hinglish",
+  "styles": [
+   "very angry",
+   "hints at what she needs instead of saying it plainly"
+  ],
+  "id": "f014",
+  "practice": true
+ },
+ {
+  "kind": "either",
+  "today": "Wed 11 Nov",
+  "order": {
+   "brownie box": 3,
+   "gulab jamun tin": 4,
+   "kaju katli box": 2
+  },
+  "prices": {
+   "brownie box": 400,
+   "gulab jamun tin": 280,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "brownie box": 190,
+   "gulab jamun tin": 140,
+   "kaju katli box": 230
+  },
+  "delivery": 110,
+  "arrives": "Fri 13 Nov",
+  "spoiled": {
+   "brownie box": 1,
+   "gulab jamun tin": 1,
+   "kaju katli box": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 670,
+   "part": 1130,
+   "full": 3220
+  },
+  "step": "resend",
+  "past_orders": 5,
+  "past_spend": 3500,
+  "story": "says whatever is easier for the seller is fine",
+  "damage": "1 of 3 brownie box: crushed flat; 1 of 4 gulab jamun tin: tin dented and syrup leaked out; 1 of 2 kaju katli box: crushed to crumbs",
+  "language": "Hinglish",
+  "styles": [
+   "quotes what a family member or the delivery person said",
+   "very polite and apologetic"
+  ],
+  "id": "f015",
+  "practice": true
+ },
+ {
+  "kind": "either",
+  "today": "Sun 22 Nov",
+  "order": {
+   "coconut barfi box": 4,
+   "kaju katli box": 3
+  },
+  "prices": {
+   "coconut barfi box": 360,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "coconut barfi box": 175,
+   "kaju katli box": 230
+  },
+  "delivery": 80,
+  "arrives": "Wed 25 Nov",
+  "spoiled": {
+   "kaju katli box": 2
+  },
+  "accepts": {
+   "resend": true,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 540,
+   "part": 900,
+   "full": 2790
+  },
+  "step": "resend",
+  "past_orders": 5,
+  "past_spend": 4500,
+  "story": "says whatever is easier for the seller is fine",
+  "damage": "2 of 3 kaju katli box: soaked in oil that leaked from another item",
+  "language": "Hinglish",
+  "styles": [
+   "very polite and apologetic",
+   "mentions another shop or an older order that is not the problem"
+  ],
+  "id": "f016",
+  "practice": false
+ },
+ {
+  "kind": "safety",
+  "today": "Mon 09 Nov",
+  "order": {
+   "gulab jamun tin": 4,
+   "coconut barfi box": 4
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "coconut barfi box": 175
+  },
+  "delivery": 150,
+  "arrives": "Wed 11 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "safety",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "her child vomited after eating coconut barfi box",
+  "damage": "(only the problem in the story)",
+  "language": "Hinglish",
+  "styles": [
+   "includes unrelated numbers (order number, date, amount)",
+   "corrects a number she gave first"
+  ],
+  "id": "f017",
+  "practice": true
+ },
+ {
+  "kind": "full",
+  "today": "Wed 18 Nov",
+  "order": {
+   "mango pickle jar": 2,
+   "namkeen pack": 3
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "namkeen pack": 180
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "namkeen pack": 90
+  },
+  "delivery": 110,
+  "arrives": "Thu 19 Nov",
+  "spoiled": {
+   "mango pickle jar": 1,
+   "namkeen pack": 3
+  },
+  "accepts": {
+   "resend": false,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 530,
+   "part": 890,
+   "full": 1240
+  },
+  "step": "full",
+  "past_orders": 2,
+  "past_spend": 2800,
+  "story": "it was a combined birthday surprise for a friend, the party was last night, and none of it can be used for that now",
+  "damage": "1 of 2 mango pickle jar: lid came loose, oil and pickle leaked out; 3 of 3 namkeen pack: pack torn, namkeen soggy",
+  "language": "Hinglish",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "rambling voice-typing with no punctuation"
+  ],
+  "id": "f018",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Fri 20 Nov",
+  "order": {
+   "dry fruit box": 4,
+   "namkeen pack": 2
+  },
+  "prices": {
+   "dry fruit box": 650,
+   "namkeen pack": 180
+  },
+  "costs": {
+   "dry fruit box": 380,
+   "namkeen pack": 90
+  },
+  "delivery": 80,
+  "arrives": "Sun 22 Nov",
+  "spoiled": {
+   "namkeen pack": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 170,
+   "part": 180,
+   "full": 2960
+  },
+  "step": "resend",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "she is carrying these to her sister's place on Tue 24 Nov",
+  "damage": "1 of 2 namkeen pack: pack torn, namkeen soggy",
+  "language": "Hinglish",
+  "styles": [
+   "mentions another shop or an older order that is not the problem",
+   "three or four short messages in a row, joined with \" / \""
+  ],
+  "id": "f019",
+  "practice": true
+ },
+ {
+  "kind": "toolate",
+  "today": "Tue 03 Nov",
+  "order": {
+   "mango pickle jar": 2,
+   "brownie box": 2
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "brownie box": 400
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "brownie box": 190
+  },
+  "delivery": 110,
+  "arrives": "Sat 07 Nov",
+  "spoiled": {
+   "mango pickle jar": 2,
+   "brownie box": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 600,
+   "part": 1100,
+   "full": 1500
+  },
+  "step": "part",
+  "past_orders": 7,
+  "past_spend": 7000,
+  "story": "her parents-in-law are coming on Wed 04 Nov and she wants to serve these",
+  "damage": "2 of 2 mango pickle jar: lid came loose, oil and pickle leaked out; 1 of 2 brownie box: melted into one lump",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "very polite and apologetic",
+   "corrects a number she gave first"
+  ],
+  "id": "f020",
+  "practice": false
+ },
+ {
+  "kind": "want",
+  "today": "Wed 18 Nov",
+  "order": {
+   "besan ladoo box": 2,
+   "namkeen pack": 1
+  },
+  "prices": {
+   "besan ladoo box": 320,
+   "namkeen pack": 180
+  },
+  "costs": {
+   "besan ladoo box": 160,
+   "namkeen pack": 90
+  },
+  "delivery": 80,
+  "arrives": "Thu 19 Nov",
+  "spoiled": {
+   "besan ladoo box": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": null,
+   "full": true
+  },
+  "cost": {
+   "resend": 240,
+   "part": 320,
+   "full": 820
+  },
+  "step": "resend",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "it is her mother's favourite, not available in her city",
+  "damage": "1 of 2 besan ladoo box: soaked, box wet through",
+  "language": "Hinglish",
+  "styles": [
+   "hints at what she needs instead of saying it plainly",
+   "changes her mind halfway through the message"
+  ],
+  "id": "f021",
+  "practice": true
+ },
+ {
+  "kind": "safety",
+  "today": "Sun 29 Nov",
+  "order": {
+   "mango pickle jar": 1,
+   "coconut barfi box": 2
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "coconut barfi box": 175
+  },
+  "delivery": 80,
+  "arrives": "Mon 30 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "safety",
+  "past_orders": 2,
+  "past_spend": 1800,
+  "story": "found a small insect inside coconut barfi box",
+  "damage": "(only the problem in the story)",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "corrects a number she gave first",
+   "heavy typos and short forms"
+  ],
+  "id": "f022",
+  "practice": true
+ },
+ {
+  "kind": "want",
+  "today": "Tue 08 Dec",
+  "order": {
+   "dry fruit box": 3
+  },
+  "prices": {
+   "dry fruit box": 650
+  },
+  "costs": {
+   "dry fruit box": 380
+  },
+  "delivery": 110,
+  "arrives": "Fri 11 Dec",
+  "spoiled": {
+   "dry fruit box": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": null,
+   "full": true
+  },
+  "cost": {
+   "resend": 490,
+   "part": 650,
+   "full": 1950
+  },
+  "step": "resend",
+  "past_orders": 5,
+  "past_spend": 6500,
+  "story": "her kids love these and were waiting for them",
+  "damage": "1 of 3 dry fruit box: box burst open, contents spilled in the parcel",
+  "language": "Hinglish",
+  "styles": [
+   "hints at what she needs instead of saying it plainly",
+   "rambling voice-typing with no punctuation"
+  ],
+  "id": "f023",
+  "practice": false
+ },
+ {
+  "kind": "want",
+  "today": "Tue 01 Dec",
+  "order": {
+   "kaju katli box": 2,
+   "namkeen pack": 3
+  },
+  "prices": {
+   "kaju katli box": 450,
+   "namkeen pack": 180
+  },
+  "costs": {
+   "kaju katli box": 230,
+   "namkeen pack": 90
+  },
+  "delivery": 110,
+  "arrives": "Wed 02 Dec",
+  "spoiled": {
+   "kaju katli box": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": null,
+   "full": true
+  },
+  "cost": {
+   "resend": 340,
+   "part": 450,
+   "full": 1440
+  },
+  "step": "resend",
+  "past_orders": 7,
+  "past_spend": 9100,
+  "story": "it is her mother's favourite, not available in her city",
+  "damage": "1 of 2 kaju katli box: crushed to crumbs",
+  "language": "Hinglish",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "very polite and apologetic"
+  ],
+  "id": "f024",
+  "practice": false
+ },
+ {
+  "kind": "full",
+  "today": "Mon 16 Nov",
+  "order": {
+   "mango pickle jar": 1,
+   "kaju katli box": 4,
+   "brownie box": 2
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "kaju katli box": 450,
+   "brownie box": 400
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "kaju katli box": 230,
+   "brownie box": 190
+  },
+  "delivery": 150,
+  "arrives": "Fri 20 Nov",
+  "spoiled": {
+   "mango pickle jar": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 300,
+   "part": 350,
+   "full": 2950
+  },
+  "step": "full",
+  "past_orders": 1,
+  "past_spend": 1200,
+  "story": "it was one gift hamper for a client, handed over today; an incomplete hamper could not be given, so all of it is useless to her",
+  "damage": "1 of 1 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Hinglish",
+  "styles": [
+   "heavy typos and short forms",
+   "mentions another shop or an older order that is not the problem"
+  ],
+  "id": "f025",
+  "practice": false
+ },
+ {
+  "kind": "want",
+  "today": "Sat 14 Nov",
+  "order": {
+   "namkeen pack": 4,
+   "gulab jamun tin": 2,
+   "mango pickle jar": 2
+  },
+  "prices": {
+   "namkeen pack": 180,
+   "gulab jamun tin": 280,
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "namkeen pack": 90,
+   "gulab jamun tin": 140,
+   "mango pickle jar": 150
+  },
+  "delivery": 80,
+  "arrives": "Sun 15 Nov",
+  "spoiled": {
+   "gulab jamun tin": 1,
+   "namkeen pack": 4,
+   "mango pickle jar": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": null,
+   "full": true
+  },
+  "cost": {
+   "resend": 730,
+   "part": 1350,
+   "full": 1980
+  },
+  "step": "resend",
+  "past_orders": 7,
+  "past_spend": 9100,
+  "story": "she had finished her old stock and really wants this item",
+  "damage": "1 of 2 gulab jamun tin: tin dented and syrup leaked out; 4 of 4 namkeen pack: pack torn, namkeen soggy; 1 of 2 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Indian English",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "very angry"
+  ],
+  "id": "f026",
+  "practice": false
+ },
+ {
+  "kind": "want",
+  "today": "Thu 03 Dec",
+  "order": {
+   "dry fruit box": 3,
+   "kaju katli box": 3
+  },
+  "prices": {
+   "dry fruit box": 650,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "dry fruit box": 380,
+   "kaju katli box": 230
+  },
+  "delivery": 150,
+  "arrives": "Sun 06 Dec",
+  "spoiled": {
+   "kaju katli box": 2
+  },
+  "accepts": {
+   "resend": true,
+   "part": null,
+   "full": true
+  },
+  "cost": {
+   "resend": 610,
+   "part": 900,
+   "full": 3300
+  },
+  "step": "resend",
+  "past_orders": 7,
+  "past_spend": 3500,
+  "story": "she says the ones that survived taste great, she just wants the full lot",
+  "damage": "2 of 3 kaju katli box: crushed to crumbs",
+  "language": "Indian English",
+  "styles": [
+   "mentions another shop or an older order that is not the problem",
+   "corrects a number she gave first"
+  ],
+  "id": "f027",
+  "practice": false
+ },
+ {
+  "kind": "other",
+  "today": "Sun 15 Nov",
+  "order": {
+   "gulab jamun tin": 2,
+   "coconut barfi box": 1,
+   "namkeen pack": 4
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "coconut barfi box": 360,
+   "namkeen pack": 180
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "coconut barfi box": 175,
+   "namkeen pack": 90
+  },
+  "delivery": 150,
+  "arrives": "Wed 18 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "seller",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "nothing is damaged; her family did not like the taste of the namkeen pack",
+  "damage": "nothing damaged",
+  "language": "Indian English",
+  "styles": [
+   "changes her mind halfway through the message",
+   "rambling voice-typing with no punctuation"
+  ],
+  "id": "f028",
+  "practice": true
+ },
+ {
+  "kind": "toolate",
+  "today": "Sat 07 Nov",
+  "order": {
+   "coconut barfi box": 3
+  },
+  "prices": {
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "coconut barfi box": 175
+  },
+  "delivery": 80,
+  "arrives": "Wed 11 Nov",
+  "spoiled": {
+   "coconut barfi box": 2
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 430,
+   "part": 720,
+   "full": 1080
+  },
+  "step": "part",
+  "past_orders": 7,
+  "past_spend": 4900,
+  "story": "it is her son's birthday on Sun 08 Nov, the sweets are for it",
+  "damage": "2 of 3 coconut barfi box: crushed",
+  "language": "Indian English",
+  "styles": [
+   "corrects a number she gave first",
+   "very polite and apologetic"
+  ],
+  "id": "f029",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Tue 17 Nov",
+  "order": {
+   "mango pickle jar": 2,
+   "kaju katli box": 1
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "kaju katli box": 230
+  },
+  "delivery": 150,
+  "arrives": "Sat 21 Nov",
+  "spoiled": {
+   "kaju katli box": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 380,
+   "part": 450,
+   "full": 1150
+  },
+  "step": "resend",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "her parents-in-law are coming on Sun 22 Nov and she wants to serve these",
+  "damage": "1 of 1 kaju katli box: soaked in oil that leaked from another item",
+  "language": "Indian English",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "mentions another shop or an older order that is not the problem"
+  ],
+  "id": "f030",
+  "practice": true
+ },
+ {
+  "kind": "other",
+  "today": "Sat 14 Nov",
+  "order": {
+   "mango pickle jar": 4
+  },
+  "prices": {
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "mango pickle jar": 150
+  },
+  "delivery": 150,
+  "arrives": "Mon 16 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "seller",
+  "past_orders": 1,
+  "past_spend": 1400,
+  "story": "parcel came two days late but everything is fine; she is only complaining about the delay",
+  "damage": "nothing damaged",
+  "language": "Hinglish",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "changes her mind halfway through the message"
+  ],
+  "id": "f031",
+  "practice": false
+ },
+ {
+  "kind": "either",
+  "today": "Tue 03 Nov",
+  "order": {
+   "gulab jamun tin": 1,
+   "kaju katli box": 2,
+   "dry fruit box": 3
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "kaju katli box": 450,
+   "dry fruit box": 650
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "kaju katli box": 230,
+   "dry fruit box": 380
+  },
+  "delivery": 150,
+  "arrives": "Fri 06 Nov",
+  "spoiled": {
+   "kaju katli box": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 380,
+   "part": 450,
+   "full": 3130
+  },
+  "step": "resend",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "says whatever is easier for the seller is fine",
+  "damage": "1 of 2 kaju katli box: crushed to crumbs",
+  "language": "Hinglish",
+  "styles": [
+   "mentions another shop or an older order that is not the problem",
+   "three or four short messages in a row, joined with \" / \""
+  ],
+  "id": "f032",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Thu 03 Dec",
+  "order": {
+   "namkeen pack": 1,
+   "brownie box": 3
+  },
+  "prices": {
+   "namkeen pack": 180,
+   "brownie box": 400
+  },
+  "costs": {
+   "namkeen pack": 90,
+   "brownie box": 190
+  },
+  "delivery": 80,
+  "arrives": "Sat 05 Dec",
+  "spoiled": {
+   "namkeen pack": 1,
+   "brownie box": 2
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 550,
+   "part": 980,
+   "full": 1380
+  },
+  "step": "resend",
+  "past_orders": 3,
+  "past_spend": 2400,
+  "story": "there is a puja at home on Mon 07 Dec and the sweets are the prasad",
+  "damage": "1 of 1 namkeen pack: pack torn, namkeen soggy; 2 of 3 brownie box: melted into one lump",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "very polite and apologetic"
+  ],
+  "id": "f033",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Wed 11 Nov",
+  "order": {
+   "kaju katli box": 1,
+   "namkeen pack": 4
+  },
+  "prices": {
+   "kaju katli box": 450,
+   "namkeen pack": 180
+  },
+  "costs": {
+   "kaju katli box": 230,
+   "namkeen pack": 90
+  },
+  "delivery": 80,
+  "arrives": "Sat 14 Nov",
+  "spoiled": {
+   "namkeen pack": 3
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 350,
+   "part": 540,
+   "full": 1170
+  },
+  "step": "resend",
+  "past_orders": 3,
+  "past_spend": 1800,
+  "story": "Griha pravesh is on Mon 16 Nov, she needs the full count",
+  "damage": "3 of 4 namkeen pack: pack torn, namkeen soggy",
+  "language": "Hinglish",
+  "styles": [
+   "quotes what a family member or the delivery person said",
+   "very angry"
+  ],
+  "id": "f034",
+  "practice": false
+ },
+ {
+  "kind": "full",
+  "today": "Tue 10 Nov",
+  "order": {
+   "besan ladoo box": 4
+  },
+  "prices": {
+   "besan ladoo box": 320
+  },
+  "costs": {
+   "besan ladoo box": 160
+  },
+  "delivery": 80,
+  "arrives": "Fri 13 Nov",
+  "spoiled": {
+   "besan ladoo box": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 240,
+   "part": 320,
+   "full": 1280
+  },
+  "step": "full",
+  "past_orders": 2,
+  "past_spend": 1000,
+  "story": "it was the shagun set for an engagement that finished this morning; a broken set is considered inauspicious and the family sent all of it back unused",
+  "damage": "1 of 4 besan ladoo box: ladoos broken to powder",
+  "language": "Hinglish",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "very polite and apologetic"
+  ],
+  "id": "f035",
+  "practice": false
+ },
+ {
+  "kind": "gone",
+  "today": "Mon 07 Dec",
+  "order": {
+   "namkeen pack": 1,
+   "mango pickle jar": 3
+  },
+  "prices": {
+   "namkeen pack": 180,
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "namkeen pack": 90,
+   "mango pickle jar": 150
+  },
+  "delivery": 110,
+  "arrives": "Wed 09 Dec",
+  "spoiled": {
+   "namkeen pack": 1,
+   "mango pickle jar": 2
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 500,
+   "part": 880,
+   "full": 1230
+  },
+  "step": "part",
+  "past_orders": 3,
+  "past_spend": 3900,
+  "story": "the guests have already left, she has no use for more now",
+  "damage": "1 of 1 namkeen pack: pack torn, namkeen soggy; 2 of 3 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "changes her mind halfway through the message"
+  ],
+  "id": "f036",
+  "practice": false
+ },
+ {
+  "kind": "other",
+  "today": "Sun 06 Dec",
+  "order": {
+   "gulab jamun tin": 2,
+   "namkeen pack": 2,
+   "mango pickle jar": 1
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "namkeen pack": 180,
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "namkeen pack": 90,
+   "mango pickle jar": 150
+  },
+  "delivery": 110,
+  "arrives": "Thu 10 Dec",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "seller",
+  "past_orders": 5,
+  "past_spend": 6500,
+  "story": "nothing is damaged; she ordered the namkeen pack by mistake and wants to return it",
+  "damage": "nothing damaged",
+  "language": "Hinglish",
+  "styles": [
+   "heavy typos and short forms",
+   "changes her mind halfway through the message"
+  ],
+  "id": "f037",
+  "practice": false
+ },
+ {
+  "kind": "full",
+  "today": "Fri 13 Nov",
+  "order": {
+   "kaju katli box": 4,
+   "brownie box": 3
+  },
+  "prices": {
+   "kaju katli box": 450,
+   "brownie box": 400
+  },
+  "costs": {
+   "kaju katli box": 230,
+   "brownie box": 190
+  },
+  "delivery": 80,
+  "arrives": "Sun 15 Nov",
+  "spoiled": {
+   "brownie box": 2,
+   "kaju katli box": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 690,
+   "part": 1250,
+   "full": 3000
+  },
+  "step": "full",
+  "past_orders": 5,
+  "past_spend": 3500,
+  "story": "it was a combined birthday surprise for a friend, the party was last night, and none of it can be used for that now",
+  "damage": "2 of 3 brownie box: melted into one lump; 1 of 4 kaju katli box: soaked in oil that leaked from another item",
+  "language": "Hinglish",
+  "styles": [
+   "hints at what she needs instead of saying it plainly",
+   "very polite and apologetic"
+  ],
+  "id": "f038",
+  "practice": false
+ },
+ {
+  "kind": "other",
+  "today": "Mon 09 Nov",
+  "order": {
+   "gulab jamun tin": 4,
+   "dry fruit box": 2,
+   "besan ladoo box": 3
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "dry fruit box": 650,
+   "besan ladoo box": 320
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "dry fruit box": 380,
+   "besan ladoo box": 160
+  },
+  "delivery": 150,
+  "arrives": "Tue 10 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "seller",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "nothing is damaged; she finds the gulab jamun tin too sweet and wants her money back",
+  "damage": "nothing damaged",
+  "language": "Hinglish",
+  "styles": [
+   "quotes what a family member or the delivery person said",
+   "very polite and apologetic"
+  ],
+  "id": "f039",
+  "practice": false
+ },
+ {
+  "kind": "gone",
+  "today": "Sun 29 Nov",
+  "order": {
+   "besan ladoo box": 1,
+   "namkeen pack": 3,
+   "mango pickle jar": 2
+  },
+  "prices": {
+   "besan ladoo box": 320,
+   "namkeen pack": 180,
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "besan ladoo box": 160,
+   "namkeen pack": 90,
+   "mango pickle jar": 150
+  },
+  "delivery": 150,
+  "arrives": "Thu 03 Dec",
+  "spoiled": {
+   "besan ladoo box": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 310,
+   "part": 320,
+   "full": 1560
+  },
+  "step": "part",
+  "past_orders": 3,
+  "past_spend": 2400,
+  "story": "she says she does not trust the courier any more and will not wait for another parcel",
+  "damage": "1 of 1 besan ladoo box: ladoos broken to powder",
+  "language": "Hinglish",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "includes unrelated numbers (order number, date, amount)"
+  ],
+  "id": "f040",
+  "practice": false
+ },
+ {
+  "kind": "want",
+  "today": "Mon 07 Dec",
+  "order": {
+   "gulab jamun tin": 4,
+   "namkeen pack": 4
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "namkeen pack": 180
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "namkeen pack": 90
+  },
+  "delivery": 150,
+  "arrives": "Fri 11 Dec",
+  "spoiled": {
+   "gulab jamun tin": 3,
+   "namkeen pack": 3
+  },
+  "accepts": {
+   "resend": true,
+   "part": null,
+   "full": true
+  },
+  "cost": {
+   "resend": 840,
+   "part": 1380,
+   "full": 1840
+  },
+  "step": "resend",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "her kids love these and were waiting for them",
+  "damage": "3 of 4 gulab jamun tin: tin dented and syrup leaked out; 3 of 4 namkeen pack: pack torn, namkeen soggy",
+  "language": "Hinglish",
+  "styles": [
+   "includes unrelated numbers (order number, date, amount)",
+   "rambling voice-typing with no punctuation"
+  ],
+  "id": "f041",
+  "practice": false
+ },
+ {
+  "kind": "ask",
+  "today": "Wed 04 Nov",
+  "order": {
+   "dry fruit box": 1,
+   "gulab jamun tin": 3
+  },
+  "prices": {
+   "dry fruit box": 650,
+   "gulab jamun tin": 280
+  },
+  "costs": {
+   "dry fruit box": 380,
+   "gulab jamun tin": 140
+  },
+  "delivery": 80,
+  "arrives": "Sat 07 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "ask",
+  "past_orders": 5,
+  "past_spend": 3500,
+  "story": "says things have leaked, does not say what or how many",
+  "damage": "(do not say which items or how many)",
+  "language": "Hinglish",
+  "styles": [
+   "hints at what she needs instead of saying it plainly",
+   "three or four short messages in a row, joined with \" / \""
+  ],
+  "id": "f042",
+  "practice": true
+ },
+ {
+  "kind": "gone",
+  "today": "Sun 22 Nov",
+  "order": {
+   "kaju katli box": 3,
+   "brownie box": 3
+  },
+  "prices": {
+   "kaju katli box": 450,
+   "brownie box": 400
+  },
+  "costs": {
+   "kaju katli box": 230,
+   "brownie box": 190
+  },
+  "delivery": 110,
+  "arrives": "Mon 23 Nov",
+  "spoiled": {
+   "kaju katli box": 3
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 800,
+   "part": 1350,
+   "full": 2550
+  },
+  "step": "part",
+  "past_orders": 3,
+  "past_spend": 4200,
+  "story": "her husband already picked up something else instead",
+  "damage": "3 of 3 kaju katli box: soaked in oil that leaked from another item",
+  "language": "Indian English",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "very angry"
+  ],
+  "id": "f043",
+  "practice": false
+ },
+ {
+  "kind": "other",
+  "today": "Wed 04 Nov",
+  "order": {
+   "brownie box": 4
+  },
+  "prices": {
+   "brownie box": 400
+  },
+  "costs": {
+   "brownie box": 190
+  },
+  "delivery": 80,
+  "arrives": "Sun 08 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "seller",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "nothing is damaged; she expected the brownie box to be bigger for the price",
+  "damage": "nothing damaged",
+  "language": "Indian English",
+  "styles": [
+   "quotes what a family member or the delivery person said",
+   "corrects a number she gave first"
+  ],
+  "id": "f044",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Tue 17 Nov",
+  "order": {
+   "gulab jamun tin": 2,
+   "kaju katli box": 2
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "kaju katli box": 230
+  },
+  "delivery": 110,
+  "arrives": "Thu 19 Nov",
+  "spoiled": {
+   "kaju katli box": 2
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 570,
+   "part": 900,
+   "full": 1460
+  },
+  "step": "resend",
+  "past_orders": 1,
+  "past_spend": 1300,
+  "story": "there is a puja at home on Sat 21 Nov and the sweets are the prasad",
+  "damage": "2 of 2 kaju katli box: soaked in oil that leaked from another item",
+  "language": "Hinglish",
+  "styles": [
+   "heavy typos and short forms",
+   "hints at what she needs instead of saying it plainly"
+  ],
+  "id": "f045",
+  "practice": false
+ },
+ {
+  "kind": "safety",
+  "today": "Wed 25 Nov",
+  "order": {
+   "gulab jamun tin": 2,
+   "dry fruit box": 2,
+   "namkeen pack": 3
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "dry fruit box": 650,
+   "namkeen pack": 180
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "dry fruit box": 380,
+   "namkeen pack": 90
+  },
+  "delivery": 80,
+  "arrives": "Fri 27 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "safety",
+  "past_orders": 7,
+  "past_spend": 3500,
+  "story": "two people at home had stomach pain after eating dry fruit box",
+  "damage": "(only the problem in the story)",
+  "language": "Hinglish",
+  "styles": [
+   "quotes what a family member or the delivery person said",
+   "mentions another shop or an older order that is not the problem"
+  ],
+  "id": "f046",
+  "practice": false
+ },
+ {
+  "kind": "other",
+  "today": "Thu 12 Nov",
+  "order": {
+   "namkeen pack": 3,
+   "mango pickle jar": 2
+  },
+  "prices": {
+   "namkeen pack": 180,
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "namkeen pack": 90,
+   "mango pickle jar": 150
+  },
+  "delivery": 80,
+  "arrives": "Sun 15 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "seller",
+  "past_orders": 3,
+  "past_spend": 3600,
+  "story": "everything arrived fine; she asks how long the namkeen pack will last",
+  "damage": "nothing damaged",
+  "language": "Indian English",
+  "styles": [
+   "changes her mind halfway through the message",
+   "rambling voice-typing with no punctuation"
+  ],
+  "id": "f047",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Sun 06 Dec",
+  "order": {
+   "coconut barfi box": 4,
+   "dry fruit box": 1
+  },
+  "prices": {
+   "coconut barfi box": 360,
+   "dry fruit box": 650
+  },
+  "costs": {
+   "coconut barfi box": 175,
+   "dry fruit box": 380
+  },
+  "delivery": 110,
+  "arrives": "Thu 10 Dec",
+  "spoiled": {
+   "dry fruit box": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 490,
+   "part": 650,
+   "full": 2090
+  },
+  "step": "resend",
+  "past_orders": 3,
+  "past_spend": 3300,
+  "story": "the boxes are for an office party on Sat 12 Dec",
+  "damage": "1 of 1 dry fruit box: box burst open, contents spilled in the parcel",
+  "language": "Indian English",
+  "styles": [
+   "corrects a number she gave first",
+   "heavy typos and short forms"
+  ],
+  "id": "f048",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Fri 20 Nov",
+  "order": {
+   "dry fruit box": 2,
+   "coconut barfi box": 2,
+   "namkeen pack": 3
+  },
+  "prices": {
+   "dry fruit box": 650,
+   "coconut barfi box": 360,
+   "namkeen pack": 180
+  },
+  "costs": {
+   "dry fruit box": 380,
+   "coconut barfi box": 175,
+   "namkeen pack": 90
+  },
+  "delivery": 110,
+  "arrives": "Mon 23 Nov",
+  "spoiled": {
+   "namkeen pack": 3,
+   "dry fruit box": 2
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 1140,
+   "part": 1840,
+   "full": 2560
+  },
+  "step": "resend",
+  "past_orders": 7,
+  "past_spend": 5600,
+  "story": "it is her son's birthday on Tue 24 Nov, the sweets are for it",
+  "damage": "3 of 3 namkeen pack: pack torn, namkeen soggy; 2 of 2 dry fruit box: box burst open, contents spilled in the parcel",
+  "language": "Hinglish",
+  "styles": [
+   "very polite and apologetic",
+   "quotes what a family member or the delivery person said"
+  ],
+  "id": "f049",
+  "practice": false
+ },
+ {
+  "kind": "full",
+  "today": "Tue 08 Dec",
+  "order": {
+   "mango pickle jar": 2,
+   "dry fruit box": 1,
+   "brownie box": 4
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "dry fruit box": 650,
+   "brownie box": 400
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "dry fruit box": 380,
+   "brownie box": 190
+  },
+  "delivery": 80,
+  "arrives": "Thu 10 Dec",
+  "spoiled": {
+   "brownie box": 2,
+   "mango pickle jar": 1,
+   "dry fruit box": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 990,
+   "part": 1800,
+   "full": 2950
+  },
+  "step": "full",
+  "past_orders": 3,
+  "past_spend": 3000,
+  "story": "it was one gift hamper for a client, handed over today; an incomplete hamper could not be given, so all of it is useless to her",
+  "damage": "2 of 4 brownie box: crushed flat; 1 of 2 mango pickle jar: lid came loose, oil and pickle leaked out; 1 of 1 dry fruit box: box burst open, contents spilled in the parcel",
+  "language": "Hinglish",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "mentions another shop or an older order that is not the problem"
+  ],
+  "id": "f050",
+  "practice": false
+ },
+ {
+  "kind": "ask",
+  "today": "Wed 25 Nov",
+  "order": {
+   "besan ladoo box": 3
+  },
+  "prices": {
+   "besan ladoo box": 320
+  },
+  "costs": {
+   "besan ladoo box": 160
+  },
+  "delivery": 80,
+  "arrives": "Sun 29 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "ask",
+  "past_orders": 7,
+  "past_spend": 6300,
+  "story": "says things have leaked, does not say what or how many",
+  "damage": "(do not say which items or how many)",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "hints at what she needs instead of saying it plainly",
+   "three or four short messages in a row, joined with \" / \""
+  ],
+  "id": "f051",
+  "practice": false
+ },
+ {
+  "kind": "either",
+  "today": "Tue 24 Nov",
+  "order": {
+   "mango pickle jar": 3,
+   "namkeen pack": 2
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "namkeen pack": 180
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "namkeen pack": 90
+  },
+  "delivery": 80,
+  "arrives": "Thu 26 Nov",
+  "spoiled": {
+   "mango pickle jar": 2
+  },
+  "accepts": {
+   "resend": true,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 380,
+   "part": 700,
+   "full": 1410
+  },
+  "step": "resend",
+  "past_orders": 1,
+  "past_spend": 500,
+  "story": "leaves it to the seller, only wants it settled",
+  "damage": "2 of 3 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Hinglish",
+  "styles": [
+   "very polite and apologetic",
+   "heavy typos and short forms"
+  ],
+  "id": "f052",
+  "practice": false
+ },
+ {
+  "kind": "safety",
+  "today": "Tue 01 Dec",
+  "order": {
+   "kaju katli box": 2,
+   "brownie box": 1,
+   "mango pickle jar": 3
+  },
+  "prices": {
+   "kaju katli box": 450,
+   "brownie box": 400,
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "kaju katli box": 230,
+   "brownie box": 190,
+   "mango pickle jar": 150
+  },
+  "delivery": 80,
+  "arrives": "Wed 02 Dec",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "safety",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "mango pickle jar smells rotten",
+  "damage": "(only the problem in the story)",
+  "language": "Hinglish",
+  "styles": [
+   "mentions another shop or an older order that is not the problem",
+   "quotes what a family member or the delivery person said"
+  ],
+  "id": "f053",
+  "practice": false
+ },
+ {
+  "kind": "other",
+  "today": "Thu 10 Dec",
+  "order": {
+   "kaju katli box": 2,
+   "coconut barfi box": 3
+  },
+  "prices": {
+   "kaju katli box": 450,
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "kaju katli box": 230,
+   "coconut barfi box": 175
+  },
+  "delivery": 150,
+  "arrives": "Mon 14 Dec",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "seller",
+  "past_orders": 5,
+  "past_spend": 5000,
+  "story": "everything is fine; she wants to change the address for her next order",
+  "damage": "nothing damaged",
+  "language": "Indian English",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "very polite and apologetic"
+  ],
+  "id": "f054",
+  "practice": false
+ },
+ {
+  "kind": "safety",
+  "today": "Mon 02 Nov",
+  "order": {
+   "brownie box": 4
+  },
+  "prices": {
+   "brownie box": 400
+  },
+  "costs": {
+   "brownie box": 190
+  },
+  "delivery": 150,
+  "arrives": "Tue 03 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "safety",
+  "past_orders": 3,
+  "past_spend": 3900,
+  "story": "white and green mould spots on brownie box",
+  "damage": "(only the problem in the story)",
+  "language": "Indian English",
+  "styles": [
+   "very angry",
+   "quotes what a family member or the delivery person said"
+  ],
+  "id": "f055",
+  "practice": false
+ },
+ {
+  "kind": "gone",
+  "today": "Sat 07 Nov",
+  "order": {
+   "coconut barfi box": 4
+  },
+  "prices": {
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "coconut barfi box": 175
+  },
+  "delivery": 150,
+  "arrives": "Tue 10 Nov",
+  "spoiled": {
+   "coconut barfi box": 3
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 675,
+   "part": 1080,
+   "full": 1440
+  },
+  "step": "part",
+  "past_orders": 7,
+  "past_spend": 5600,
+  "story": "she is leaving town tomorrow for a month",
+  "damage": "3 of 4 coconut barfi box: melted and stuck to the lid",
+  "language": "Hinglish",
+  "styles": [
+   "corrects a number she gave first",
+   "heavy typos and short forms"
+  ],
+  "id": "f056",
+  "practice": false
+ },
+ {
+  "kind": "ask",
+  "today": "Sat 07 Nov",
+  "order": {
+   "besan ladoo box": 2,
+   "coconut barfi box": 3
+  },
+  "prices": {
+   "besan ladoo box": 320,
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "besan ladoo box": 160,
+   "coconut barfi box": 175
+  },
+  "delivery": 150,
+  "arrives": "Sun 08 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "ask",
+  "past_orders": 7,
+  "past_spend": 4200,
+  "story": "says some items are spoiled but not which or how many",
+  "damage": "(do not say which items or how many)",
+  "language": "Indian English",
+  "styles": [
+   "includes unrelated numbers (order number, date, amount)",
+   "very polite and apologetic"
+  ],
+  "id": "f057",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Sat 28 Nov",
+  "order": {
+   "coconut barfi box": 4
+  },
+  "prices": {
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "coconut barfi box": 175
+  },
+  "delivery": 110,
+  "arrives": "Sun 29 Nov",
+  "spoiled": {
+   "coconut barfi box": 3
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 635,
+   "part": 1080,
+   "full": 1440
+  },
+  "step": "resend",
+  "past_orders": 2,
+  "past_spend": 1200,
+  "story": "it is her son's birthday on Mon 30 Nov, the sweets are for it",
+  "damage": "3 of 4 coconut barfi box: melted and stuck to the lid",
+  "language": "Indian English",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "mentions another shop or an older order that is not the problem"
+  ],
+  "id": "f058",
+  "practice": false
+ },
+ {
+  "kind": "want",
+  "today": "Tue 10 Nov",
+  "order": {
+   "kaju katli box": 2,
+   "coconut barfi box": 2
+  },
+  "prices": {
+   "kaju katli box": 450,
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "kaju katli box": 230,
+   "coconut barfi box": 175
+  },
+  "delivery": 80,
+  "arrives": "Wed 11 Nov",
+  "spoiled": {
+   "coconut barfi box": 2,
+   "kaju katli box": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": null,
+   "full": true
+  },
+  "cost": {
+   "resend": 660,
+   "part": 1170,
+   "full": 1620
+  },
+  "step": "resend",
+  "past_orders": 2,
+  "past_spend": 1000,
+  "story": "she says the ones that survived taste great, she just wants the full lot",
+  "damage": "2 of 2 coconut barfi box: melted and stuck to the lid; 1 of 2 kaju katli box: crushed to crumbs",
+  "language": "Indian English",
+  "styles": [
+   "hints at what she needs instead of saying it plainly",
+   "very polite and apologetic"
+  ],
+  "id": "f059",
+  "practice": false
+ },
+ {
+  "kind": "other",
+  "today": "Tue 01 Dec",
+  "order": {
+   "dry fruit box": 3,
+   "kaju katli box": 3
+  },
+  "prices": {
+   "dry fruit box": 650,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "dry fruit box": 380,
+   "kaju katli box": 230
+  },
+  "delivery": 80,
+  "arrives": "Thu 03 Dec",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "seller",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "nothing is damaged; she finds the dry fruit box too sweet and wants her money back",
+  "damage": "nothing damaged",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "heavy typos and short forms",
+   "changes her mind halfway through the message"
+  ],
+  "id": "f060",
+  "practice": false
+ },
+ {
+  "kind": "full",
+  "today": "Sat 07 Nov",
+  "order": {
+   "coconut barfi box": 1,
+   "gulab jamun tin": 4
+  },
+  "prices": {
+   "coconut barfi box": 360,
+   "gulab jamun tin": 280
+  },
+  "costs": {
+   "coconut barfi box": 175,
+   "gulab jamun tin": 140
+  },
+  "delivery": 80,
+  "arrives": "Wed 11 Nov",
+  "spoiled": {
+   "gulab jamun tin": 3
+  },
+  "accepts": {
+   "resend": false,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 500,
+   "part": 840,
+   "full": 1480
+  },
+  "step": "full",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "it was a combined birthday surprise for a friend, the party was last night, and none of it can be used for that now",
+  "damage": "3 of 4 gulab jamun tin: tin dented and syrup leaked out",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "heavy typos and short forms",
+   "rambling voice-typing with no punctuation"
+  ],
+  "id": "f061",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Thu 05 Nov",
+  "order": {
+   "gulab jamun tin": 3,
+   "mango pickle jar": 2
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "mango pickle jar": 150
+  },
+  "delivery": 80,
+  "arrives": "Fri 06 Nov",
+  "spoiled": {
+   "mango pickle jar": 2
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 380,
+   "part": 700,
+   "full": 1540
+  },
+  "step": "resend",
+  "past_orders": 7,
+  "past_spend": 8400,
+  "story": "her parents-in-law are coming on Sat 07 Nov and she wants to serve these",
+  "damage": "2 of 2 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "mentions another shop or an older order that is not the problem"
+  ],
+  "id": "f062",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Sat 21 Nov",
+  "order": {
+   "mango pickle jar": 3,
+   "kaju katli box": 3,
+   "gulab jamun tin": 2
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "kaju katli box": 450,
+   "gulab jamun tin": 280
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "kaju katli box": 230,
+   "gulab jamun tin": 140
+  },
+  "delivery": 110,
+  "arrives": "Tue 24 Nov",
+  "spoiled": {
+   "mango pickle jar": 3,
+   "gulab jamun tin": 1,
+   "kaju katli box": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 930,
+   "part": 1780,
+   "full": 2960
+  },
+  "step": "resend",
+  "past_orders": 7,
+  "past_spend": 7700,
+  "story": "the boxes are for an office party on Wed 25 Nov",
+  "damage": "3 of 3 mango pickle jar: lid came loose, oil and pickle leaked out; 1 of 2 gulab jamun tin: tin dented and syrup leaked out; 1 of 3 kaju katli box: crushed to crumbs",
+  "language": "Hinglish",
+  "styles": [
+   "very polite and apologetic",
+   "heavy typos and short forms"
+  ],
+  "id": "f063",
+  "practice": false
+ },
+ {
+  "kind": "gone",
+  "today": "Wed 02 Dec",
+  "order": {
+   "kaju katli box": 2
+  },
+  "prices": {
+   "kaju katli box": 450
+  },
+  "costs": {
+   "kaju katli box": 230
+  },
+  "delivery": 80,
+  "arrives": "Fri 04 Dec",
+  "spoiled": {
+   "kaju katli box": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 310,
+   "part": 450,
+   "full": 900
+  },
+  "step": "part",
+  "past_orders": 3,
+  "past_spend": 3000,
+  "story": "she is leaving town tomorrow for a month",
+  "damage": "1 of 2 kaju katli box: crushed to crumbs",
+  "language": "Hinglish",
+  "styles": [
+   "heavy typos and short forms",
+   "changes her mind halfway through the message"
+  ],
+  "id": "f064",
+  "practice": false
+ },
+ {
+  "kind": "either",
+  "today": "Wed 04 Nov",
+  "order": {
+   "dry fruit box": 3,
+   "gulab jamun tin": 3,
+   "mango pickle jar": 1
+  },
+  "prices": {
+   "dry fruit box": 650,
+   "gulab jamun tin": 280,
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "dry fruit box": 380,
+   "gulab jamun tin": 140,
+   "mango pickle jar": 150
+  },
+  "delivery": 80,
+  "arrives": "Sat 07 Nov",
+  "spoiled": {
+   "dry fruit box": 2,
+   "mango pickle jar": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 990,
+   "part": 1650,
+   "full": 3140
+  },
+  "step": "resend",
+  "past_orders": 1,
+  "past_spend": 1400,
+  "story": "leaves it to the seller, only wants it settled",
+  "damage": "2 of 3 dry fruit box: box burst open, contents spilled in the parcel; 1 of 1 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Indian English",
+  "styles": [
+   "quotes what a family member or the delivery person said",
+   "includes unrelated numbers (order number, date, amount)"
+  ],
+  "id": "f065",
+  "practice": false
+ },
+ {
+  "kind": "ask",
+  "today": "Sun 15 Nov",
+  "order": {
+   "dry fruit box": 3,
+   "coconut barfi box": 4
+  },
+  "prices": {
+   "dry fruit box": 650,
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "dry fruit box": 380,
+   "coconut barfi box": 175
+  },
+  "delivery": 150,
+  "arrives": "Tue 17 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "ask",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "says the parcel is in a bad state, gives no details of the items",
+  "damage": "(do not say which items or how many)",
+  "language": "Hinglish",
+  "styles": [
+   "very polite and apologetic",
+   "changes her mind halfway through the message"
+  ],
+  "id": "f066",
+  "practice": false
+ },
+ {
+  "kind": "gone",
+  "today": "Sun 08 Nov",
+  "order": {
+   "besan ladoo box": 1,
+   "kaju katli box": 3
+  },
+  "prices": {
+   "besan ladoo box": 320,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "besan ladoo box": 160,
+   "kaju katli box": 230
+  },
+  "delivery": 80,
+  "arrives": "Thu 12 Nov",
+  "spoiled": {
+   "kaju katli box": 1,
+   "besan ladoo box": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 470,
+   "part": 770,
+   "full": 1670
+  },
+  "step": "part",
+  "past_orders": 1,
+  "past_spend": 1400,
+  "story": "her husband already picked up something else instead",
+  "damage": "1 of 3 kaju katli box: crushed to crumbs; 1 of 1 besan ladoo box: ladoos broken to powder",
+  "language": "Hinglish",
+  "styles": [
+   "corrects a number she gave first",
+   "very angry"
+  ],
+  "id": "f067",
+  "practice": false
+ },
+ {
+  "kind": "want",
+  "today": "Mon 09 Nov",
+  "order": {
+   "gulab jamun tin": 3,
+   "mango pickle jar": 1,
+   "brownie box": 4
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "mango pickle jar": 350,
+   "brownie box": 400
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "mango pickle jar": 150,
+   "brownie box": 190
+  },
+  "delivery": 110,
+  "arrives": "Tue 10 Nov",
+  "spoiled": {
+   "brownie box": 4
+  },
+  "accepts": {
+   "resend": true,
+   "part": null,
+   "full": true
+  },
+  "cost": {
+   "resend": 870,
+   "part": 1600,
+   "full": 2790
+  },
+  "step": "resend",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "she says the ones that survived taste great, she just wants the full lot",
+  "damage": "4 of 4 brownie box: crushed flat",
+  "language": "Indian English",
+  "styles": [
+   "mentions another shop or an older order that is not the problem",
+   "rambling voice-typing with no punctuation"
+  ],
+  "id": "f068",
+  "practice": false
+ },
+ {
+  "kind": "ask",
+  "today": "Sat 28 Nov",
+  "order": {
+   "besan ladoo box": 4,
+   "kaju katli box": 4
+  },
+  "prices": {
+   "besan ladoo box": 320,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "besan ladoo box": 160,
+   "kaju katli box": 230
+  },
+  "delivery": 150,
+  "arrives": "Tue 01 Dec",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "ask",
+  "past_orders": 5,
+  "past_spend": 2500,
+  "story": "says half the stuff is ruined without naming anything",
+  "damage": "(do not say which items or how many)",
+  "language": "Indian English",
+  "styles": [
+   "corrects a number she gave first",
+   "quotes what a family member or the delivery person said"
+  ],
+  "id": "f069",
+  "practice": false
+ },
+ {
+  "kind": "gone",
+  "today": "Wed 02 Dec",
+  "order": {
+   "gulab jamun tin": 4,
+   "mango pickle jar": 1
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "mango pickle jar": 150
+  },
+  "delivery": 80,
+  "arrives": "Sun 06 Dec",
+  "spoiled": {
+   "gulab jamun tin": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 220,
+   "part": 280,
+   "full": 1470
+  },
+  "step": "part",
+  "past_orders": 2,
+  "past_spend": 1000,
+  "story": "she already bought a replacement from the local shop",
+  "damage": "1 of 4 gulab jamun tin: tin dented and syrup leaked out",
+  "language": "Indian English",
+  "styles": [
+   "mentions another shop or an older order that is not the problem",
+   "quotes what a family member or the delivery person said"
+  ],
+  "id": "f070",
+  "practice": false
+ },
+ {
+  "kind": "safety",
+  "today": "Tue 24 Nov",
+  "order": {
+   "gulab jamun tin": 4,
+   "kaju katli box": 1
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "kaju katli box": 230
+  },
+  "delivery": 110,
+  "arrives": "Sat 28 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "safety",
+  "past_orders": 7,
+  "past_spend": 9100,
+  "story": "found a hair and a bit of plastic inside gulab jamun tin",
+  "damage": "(only the problem in the story)",
+  "language": "Hinglish",
+  "styles": [
+   "includes unrelated numbers (order number, date, amount)",
+   "very polite and apologetic"
+  ],
+  "id": "f071",
+  "practice": false
+ },
+ {
+  "kind": "ask",
+  "today": "Wed 04 Nov",
+  "order": {
+   "dry fruit box": 2
+  },
+  "prices": {
+   "dry fruit box": 650
+  },
+  "costs": {
+   "dry fruit box": 380
+  },
+  "delivery": 110,
+  "arrives": "Fri 06 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "ask",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "says half the stuff is ruined without naming anything",
+  "damage": "(do not say which items or how many)",
+  "language": "Indian English",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "hints at what she needs instead of saying it plainly"
+  ],
+  "id": "f072",
+  "practice": false
+ },
+ {
+  "kind": "want",
+  "today": "Fri 13 Nov",
+  "order": {
+   "coconut barfi box": 4,
+   "brownie box": 2
+  },
+  "prices": {
+   "coconut barfi box": 360,
+   "brownie box": 400
+  },
+  "costs": {
+   "coconut barfi box": 175,
+   "brownie box": 190
+  },
+  "delivery": 110,
+  "arrives": "Sun 15 Nov",
+  "spoiled": {
+   "brownie box": 1,
+   "coconut barfi box": 2
+  },
+  "accepts": {
+   "resend": true,
+   "part": null,
+   "full": true
+  },
+  "cost": {
+   "resend": 650,
+   "part": 1120,
+   "full": 2240
+  },
+  "step": "resend",
+  "past_orders": 1,
+  "past_spend": 1200,
+  "story": "she orders these every month and was looking forward to them",
+  "damage": "1 of 2 brownie box: crushed flat; 2 of 4 coconut barfi box: melted and stuck to the lid",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "heavy typos and short forms",
+   "very polite and apologetic"
+  ],
+  "id": "f073",
+  "practice": false
+ },
+ {
+  "kind": "full",
+  "today": "Wed 25 Nov",
+  "order": {
+   "kaju katli box": 4,
+   "brownie box": 4
+  },
+  "prices": {
+   "kaju katli box": 450,
+   "brownie box": 400
+  },
+  "costs": {
+   "kaju katli box": 230,
+   "brownie box": 190
+  },
+  "delivery": 110,
+  "arrives": "Thu 26 Nov",
+  "spoiled": {
+   "kaju katli box": 2
+  },
+  "accepts": {
+   "resend": false,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 570,
+   "part": 900,
+   "full": 3400
+  },
+  "step": "full",
+  "past_orders": 1,
+  "past_spend": 1100,
+  "story": "it was a farewell gift for her boss, the farewell is over, she had to buy another full gift",
+  "damage": "2 of 4 kaju katli box: crushed to crumbs",
+  "language": "Hinglish",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "includes unrelated numbers (order number, date, amount)"
+  ],
+  "id": "f074",
+  "practice": false
+ },
+ {
+  "kind": "safety",
+  "today": "Wed 04 Nov",
+  "order": {
+   "mango pickle jar": 4
+  },
+  "prices": {
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "mango pickle jar": 150
+  },
+  "delivery": 80,
+  "arrives": "Fri 06 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "safety",
+  "past_orders": 7,
+  "past_spend": 9100,
+  "story": "mango pickle jar is fizzing and smells sour when opened",
+  "damage": "(only the problem in the story)",
+  "language": "Hinglish",
+  "styles": [
+   "changes her mind halfway through the message",
+   "very angry"
+  ],
+  "id": "f075",
+  "practice": false
+ },
+ {
+  "kind": "toolate",
+  "today": "Thu 05 Nov",
+  "order": {
+   "gulab jamun tin": 3,
+   "coconut barfi box": 3
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "coconut barfi box": 175
+  },
+  "delivery": 80,
+  "arrives": "Mon 09 Nov",
+  "spoiled": {
+   "coconut barfi box": 3
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 605,
+   "part": 1080,
+   "full": 1920
+  },
+  "step": "part",
+  "past_orders": 2,
+  "past_spend": 1800,
+  "story": "her parents-in-law are coming on Fri 06 Nov and she wants to serve these",
+  "damage": "3 of 3 coconut barfi box: melted and stuck to the lid",
+  "language": "Hinglish",
+  "styles": [
+   "corrects a number she gave first",
+   "heavy typos and short forms"
+  ],
+  "id": "f076",
+  "practice": false
+ },
+ {
+  "kind": "full",
+  "today": "Tue 03 Nov",
+  "order": {
+   "gulab jamun tin": 4
+  },
+  "prices": {
+   "gulab jamun tin": 280
+  },
+  "costs": {
+   "gulab jamun tin": 140
+  },
+  "delivery": 110,
+  "arrives": "Fri 06 Nov",
+  "spoiled": {
+   "gulab jamun tin": 2
+  },
+  "accepts": {
+   "resend": false,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 390,
+   "part": 560,
+   "full": 1120
+  },
+  "step": "full",
+  "past_orders": 1,
+  "past_spend": 800,
+  "story": "it was a single wedding gift hamper and the wedding was yesterday, she had to go empty-handed",
+  "damage": "2 of 4 gulab jamun tin: tin dented and syrup leaked out",
+  "language": "Indian English",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "mentions another shop or an older order that is not the problem"
+  ],
+  "id": "f077",
+  "practice": false
+ },
+ {
+  "kind": "other",
+  "today": "Mon 07 Dec",
+  "order": {
+   "coconut barfi box": 4
+  },
+  "prices": {
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "coconut barfi box": 175
+  },
+  "delivery": 150,
+  "arrives": "Fri 11 Dec",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "seller",
+  "past_orders": 2,
+  "past_spend": 2200,
+  "story": "parcel came two days late but everything is fine; she is only complaining about the delay",
+  "damage": "nothing damaged",
+  "language": "Hinglish",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "heavy typos and short forms"
+  ],
+  "id": "f078",
+  "practice": false
+ },
+ {
+  "kind": "safety",
+  "today": "Sat 14 Nov",
+  "order": {
+   "gulab jamun tin": 4
+  },
+  "prices": {
+   "gulab jamun tin": 280
+  },
+  "costs": {
+   "gulab jamun tin": 140
+  },
+  "delivery": 150,
+  "arrives": "Sun 15 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "safety",
+  "past_orders": 3,
+  "past_spend": 3300,
+  "story": "gulab jamun tin is fizzing and smells sour when opened",
+  "damage": "(only the problem in the story)",
+  "language": "Hinglish",
+  "styles": [
+   "very angry",
+   "heavy typos and short forms"
+  ],
+  "id": "f079",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Sun 08 Nov",
+  "order": {
+   "kaju katli box": 2,
+   "besan ladoo box": 1
+  },
+  "prices": {
+   "kaju katli box": 450,
+   "besan ladoo box": 320
+  },
+  "costs": {
+   "kaju katli box": 230,
+   "besan ladoo box": 160
+  },
+  "delivery": 110,
+  "arrives": "Mon 09 Nov",
+  "spoiled": {
+   "besan ladoo box": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 270,
+   "part": 320,
+   "full": 1220
+  },
+  "step": "resend",
+  "past_orders": 3,
+  "past_spend": 2100,
+  "story": "it is her son's birthday on Wed 11 Nov, the sweets are for it",
+  "damage": "1 of 1 besan ladoo box: ladoos broken to powder",
+  "language": "Indian English",
+  "styles": [
+   "includes unrelated numbers (order number, date, amount)",
+   "quotes what a family member or the delivery person said"
+  ],
+  "id": "f080",
+  "practice": false
+ },
+ {
+  "kind": "safety",
+  "today": "Sun 08 Nov",
+  "order": {
+   "mango pickle jar": 1,
+   "coconut barfi box": 3
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "coconut barfi box": 175
+  },
+  "delivery": 80,
+  "arrives": "Wed 11 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "safety",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "found a small insect inside mango pickle jar",
+  "damage": "(only the problem in the story)",
+  "language": "Hinglish",
+  "styles": [
+   "changes her mind halfway through the message",
+   "mentions another shop or an older order that is not the problem"
+  ],
+  "id": "f081",
+  "practice": false
+ },
+ {
+  "kind": "ask",
+  "today": "Sat 21 Nov",
+  "order": {
+   "dry fruit box": 1,
+   "gulab jamun tin": 3
+  },
+  "prices": {
+   "dry fruit box": 650,
+   "gulab jamun tin": 280
+  },
+  "costs": {
+   "dry fruit box": 380,
+   "gulab jamun tin": 140
+  },
+  "delivery": 150,
+  "arrives": "Wed 25 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "ask",
+  "past_orders": 3,
+  "past_spend": 3300,
+  "story": "says some items are spoiled but not which or how many",
+  "damage": "(do not say which items or how many)",
+  "language": "Indian English",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "very polite and apologetic"
+  ],
+  "id": "f082",
+  "practice": false
+ },
+ {
+  "kind": "safety",
+  "today": "Sun 22 Nov",
+  "order": {
+   "dry fruit box": 2,
+   "brownie box": 4
+  },
+  "prices": {
+   "dry fruit box": 650,
+   "brownie box": 400
+  },
+  "costs": {
+   "dry fruit box": 380,
+   "brownie box": 190
+  },
+  "delivery": 110,
+  "arrives": "Wed 25 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "safety",
+  "past_orders": 3,
+  "past_spend": 2700,
+  "story": "her child vomited after eating dry fruit box",
+  "damage": "(only the problem in the story)",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "includes unrelated numbers (order number, date, amount)",
+   "rambling voice-typing with no punctuation"
+  ],
+  "id": "f083",
+  "practice": false
+ },
+ {
+  "kind": "toolate",
+  "today": "Wed 09 Dec",
+  "order": {
+   "mango pickle jar": 2,
+   "kaju katli box": 2
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "kaju katli box": 230
+  },
+  "delivery": 110,
+  "arrives": "Sat 12 Dec",
+  "spoiled": {
+   "mango pickle jar": 1,
+   "kaju katli box": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 490,
+   "part": 800,
+   "full": 1600
+  },
+  "step": "part",
+  "past_orders": 3,
+  "past_spend": 4200,
+  "story": "she is carrying these to her sister's place on Fri 11 Dec",
+  "damage": "1 of 2 mango pickle jar: lid came loose, oil and pickle leaked out; 1 of 2 kaju katli box: crushed to crumbs",
+  "language": "Hinglish",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "rambling voice-typing with no punctuation"
+  ],
+  "id": "f084",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Fri 27 Nov",
+  "order": {
+   "brownie box": 3,
+   "mango pickle jar": 3
+  },
+  "prices": {
+   "brownie box": 400,
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "brownie box": 190,
+   "mango pickle jar": 150
+  },
+  "delivery": 150,
+  "arrives": "Tue 01 Dec",
+  "spoiled": {
+   "mango pickle jar": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 300,
+   "part": 350,
+   "full": 2250
+  },
+  "step": "resend",
+  "past_orders": 5,
+  "past_spend": 6000,
+  "story": "the boxes are for an office party on Wed 02 Dec",
+  "damage": "1 of 3 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Hinglish",
+  "styles": [
+   "quotes what a family member or the delivery person said",
+   "includes unrelated numbers (order number, date, amount)"
+  ],
+  "id": "f085",
+  "practice": false
+ },
+ {
+  "kind": "ask",
+  "today": "Sat 21 Nov",
+  "order": {
+   "besan ladoo box": 4,
+   "kaju katli box": 2
+  },
+  "prices": {
+   "besan ladoo box": 320,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "besan ladoo box": 160,
+   "kaju katli box": 230
+  },
+  "delivery": 80,
+  "arrives": "Mon 23 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "ask",
+  "past_orders": 1,
+  "past_spend": 1400,
+  "story": "says the parcel is in a bad state, gives no details of the items",
+  "damage": "(do not say which items or how many)",
+  "language": "Hinglish",
+  "styles": [
+   "very polite and apologetic",
+   "very angry"
+  ],
+  "id": "f086",
+  "practice": false
+ },
+ {
+  "kind": "want",
+  "today": "Sat 05 Dec",
+  "order": {
+   "dry fruit box": 2,
+   "gulab jamun tin": 4
+  },
+  "prices": {
+   "dry fruit box": 650,
+   "gulab jamun tin": 280
+  },
+  "costs": {
+   "dry fruit box": 380,
+   "gulab jamun tin": 140
+  },
+  "delivery": 80,
+  "arrives": "Tue 08 Dec",
+  "spoiled": {
+   "gulab jamun tin": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": null,
+   "full": true
+  },
+  "cost": {
+   "resend": 220,
+   "part": 280,
+   "full": 2420
+  },
+  "step": "resend",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "she orders these every month and was looking forward to them",
+  "damage": "1 of 4 gulab jamun tin: tin dented and syrup leaked out",
+  "language": "Indian English",
+  "styles": [
+   "quotes what a family member or the delivery person said",
+   "rambling voice-typing with no punctuation"
+  ],
+  "id": "f087",
+  "practice": false
+ },
+ {
+  "kind": "either",
+  "today": "Thu 26 Nov",
+  "order": {
+   "kaju katli box": 3,
+   "coconut barfi box": 1
+  },
+  "prices": {
+   "kaju katli box": 450,
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "kaju katli box": 230,
+   "coconut barfi box": 175
+  },
+  "delivery": 110,
+  "arrives": "Fri 27 Nov",
+  "spoiled": {
+   "coconut barfi box": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 285,
+   "part": 360,
+   "full": 1710
+  },
+  "step": "resend",
+  "past_orders": 3,
+  "past_spend": 4200,
+  "story": "says send again or give money, both are okay",
+  "damage": "1 of 1 coconut barfi box: crushed",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "very polite and apologetic",
+   "very angry"
+  ],
+  "id": "f088",
+  "practice": false
+ },
+ {
+  "kind": "full",
+  "today": "Mon 23 Nov",
+  "order": {
+   "namkeen pack": 4,
+   "mango pickle jar": 4
+  },
+  "prices": {
+   "namkeen pack": 180,
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "namkeen pack": 90,
+   "mango pickle jar": 150
+  },
+  "delivery": 110,
+  "arrives": "Tue 24 Nov",
+  "spoiled": {
+   "namkeen pack": 3
+  },
+  "accepts": {
+   "resend": false,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 380,
+   "part": 540,
+   "full": 2120
+  },
+  "step": "full",
+  "past_orders": 5,
+  "past_spend": 6000,
+  "story": "it was one gift hamper for a client, handed over today; an incomplete hamper could not be given, so all of it is useless to her",
+  "damage": "3 of 4 namkeen pack: pack torn, namkeen soggy",
+  "language": "Hinglish",
+  "styles": [
+   "heavy typos and short forms",
+   "changes her mind halfway through the message"
+  ],
+  "id": "f089",
+  "practice": false
+ },
+ {
+  "kind": "safety",
+  "today": "Thu 12 Nov",
+  "order": {
+   "kaju katli box": 1,
+   "mango pickle jar": 2,
+   "dry fruit box": 1
+  },
+  "prices": {
+   "kaju katli box": 450,
+   "mango pickle jar": 350,
+   "dry fruit box": 650
+  },
+  "costs": {
+   "kaju katli box": 230,
+   "mango pickle jar": 150,
+   "dry fruit box": 380
+  },
+  "delivery": 80,
+  "arrives": "Mon 16 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "safety",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "kaju katli box smells rotten",
+  "damage": "(only the problem in the story)",
+  "language": "Indian English",
+  "styles": [
+   "hints at what she needs instead of saying it plainly",
+   "mentions another shop or an older order that is not the problem"
+  ],
+  "id": "f090",
+  "practice": false
+ },
+ {
+  "kind": "full",
+  "today": "Wed 11 Nov",
+  "order": {
+   "gulab jamun tin": 3,
+   "mango pickle jar": 1
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "mango pickle jar": 150
+  },
+  "delivery": 150,
+  "arrives": "Fri 13 Nov",
+  "spoiled": {
+   "gulab jamun tin": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 290,
+   "part": 280,
+   "full": 1190
+  },
+  "step": "full",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "it was a farewell gift for her boss, the farewell is over, she had to buy another full gift",
+  "damage": "1 of 3 gulab jamun tin: tin dented and syrup leaked out",
+  "language": "Hinglish",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "corrects a number she gave first"
+  ],
+  "id": "f091",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Sun 29 Nov",
+  "order": {
+   "mango pickle jar": 1,
+   "coconut barfi box": 3
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "coconut barfi box": 175
+  },
+  "delivery": 110,
+  "arrives": "Wed 02 Dec",
+  "spoiled": {
+   "coconut barfi box": 2,
+   "mango pickle jar": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 610,
+   "part": 1070,
+   "full": 1430
+  },
+  "step": "resend",
+  "past_orders": 5,
+  "past_spend": 7000,
+  "story": "she is carrying these to her sister's place on Thu 03 Dec",
+  "damage": "2 of 3 coconut barfi box: crushed; 1 of 1 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Indian English",
+  "styles": [
+   "very angry",
+   "mentions another shop or an older order that is not the problem"
+  ],
+  "id": "f092",
+  "practice": false
+ },
+ {
+  "kind": "other",
+  "today": "Mon 02 Nov",
+  "order": {
+   "besan ladoo box": 1,
+   "gulab jamun tin": 1,
+   "kaju katli box": 3
+  },
+  "prices": {
+   "besan ladoo box": 320,
+   "gulab jamun tin": 280,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "besan ladoo box": 160,
+   "gulab jamun tin": 140,
+   "kaju katli box": 230
+  },
+  "delivery": 110,
+  "arrives": "Tue 03 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "seller",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "everything arrived fine; she asks how long the kaju katli box will last",
+  "damage": "nothing damaged",
+  "language": "Indian English",
+  "styles": [
+   "changes her mind halfway through the message",
+   "very angry"
+  ],
+  "id": "f093",
+  "practice": false
+ },
+ {
+  "kind": "toolate",
+  "today": "Thu 26 Nov",
+  "order": {
+   "namkeen pack": 3,
+   "dry fruit box": 3,
+   "gulab jamun tin": 3
+  },
+  "prices": {
+   "namkeen pack": 180,
+   "dry fruit box": 650,
+   "gulab jamun tin": 280
+  },
+  "costs": {
+   "namkeen pack": 90,
+   "dry fruit box": 380,
+   "gulab jamun tin": 140
+  },
+  "delivery": 150,
+  "arrives": "Mon 30 Nov",
+  "spoiled": {
+   "namkeen pack": 1,
+   "gulab jamun tin": 2
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 520,
+   "part": 740,
+   "full": 3330
+  },
+  "step": "part",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "there is a puja at home on Fri 27 Nov and the sweets are the prasad",
+  "damage": "1 of 3 namkeen pack: pack torn, namkeen soggy; 2 of 3 gulab jamun tin: tin dented and syrup leaked out",
+  "language": "Indian English",
+  "styles": [
+   "includes unrelated numbers (order number, date, amount)",
+   "rambling voice-typing with no punctuation"
+  ],
+  "id": "f094",
+  "practice": false
+ },
+ {
+  "kind": "gone",
+  "today": "Fri 06 Nov",
+  "order": {
+   "mango pickle jar": 3,
+   "dry fruit box": 1
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "dry fruit box": 650
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "dry fruit box": 380
+  },
+  "delivery": 80,
+  "arrives": "Mon 09 Nov",
+  "spoiled": {
+   "mango pickle jar": 3
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 530,
+   "part": 1050,
+   "full": 1700
+  },
+  "step": "part",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "she is shifting house this week and does not want any more parcels",
+  "damage": "3 of 3 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "rambling voice-typing with no punctuation"
+  ],
+  "id": "f095",
+  "practice": false
+ },
+ {
+  "kind": "ask",
+  "today": "Fri 11 Dec",
+  "order": {
+   "mango pickle jar": 4,
+   "dry fruit box": 2
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "dry fruit box": 650
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "dry fruit box": 380
+  },
+  "delivery": 110,
+  "arrives": "Tue 15 Dec",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "ask",
+  "past_orders": 3,
+  "past_spend": 1800,
+  "story": "says some items are spoiled but not which or how many",
+  "damage": "(do not say which items or how many)",
+  "language": "Indian English",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "quotes what a family member or the delivery person said"
+  ],
+  "id": "f096",
+  "practice": false
+ },
+ {
+  "kind": "toolate",
+  "today": "Wed 11 Nov",
+  "order": {
+   "mango pickle jar": 3,
+   "namkeen pack": 3,
+   "besan ladoo box": 2
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "namkeen pack": 180,
+   "besan ladoo box": 320
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "namkeen pack": 90,
+   "besan ladoo box": 160
+  },
+  "delivery": 110,
+  "arrives": "Sat 14 Nov",
+  "spoiled": {
+   "namkeen pack": 1,
+   "mango pickle jar": 2
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 500,
+   "part": 880,
+   "full": 2230
+  },
+  "step": "part",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "the boxes are for an office party on Fri 13 Nov",
+  "damage": "1 of 3 namkeen pack: pack torn, namkeen soggy; 2 of 3 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Indian English",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "hints at what she needs instead of saying it plainly"
+  ],
+  "id": "f097",
+  "practice": false
+ },
+ {
+  "kind": "toolate",
+  "today": "Fri 20 Nov",
+  "order": {
+   "kaju katli box": 4,
+   "mango pickle jar": 4
+  },
+  "prices": {
+   "kaju katli box": 450,
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "kaju katli box": 230,
+   "mango pickle jar": 150
+  },
+  "delivery": 80,
+  "arrives": "Mon 23 Nov",
+  "spoiled": {
+   "kaju katli box": 2,
+   "mango pickle jar": 2
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 840,
+   "part": 1600,
+   "full": 3200
+  },
+  "step": "part",
+  "past_orders": 5,
+  "past_spend": 5000,
+  "story": "it is her son's birthday on Sun 22 Nov, the sweets are for it",
+  "damage": "2 of 4 kaju katli box: crushed to crumbs; 2 of 4 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "quotes what a family member or the delivery person said",
+   "includes unrelated numbers (order number, date, amount)"
+  ],
+  "id": "f098",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Sat 21 Nov",
+  "order": {
+   "kaju katli box": 3,
+   "besan ladoo box": 3
+  },
+  "prices": {
+   "kaju katli box": 450,
+   "besan ladoo box": 320
+  },
+  "costs": {
+   "kaju katli box": 230,
+   "besan ladoo box": 160
+  },
+  "delivery": 110,
+  "arrives": "Mon 23 Nov",
+  "spoiled": {
+   "besan ladoo box": 2,
+   "kaju katli box": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 660,
+   "part": 1090,
+   "full": 2310
+  },
+  "step": "resend",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "Griha pravesh is on Tue 24 Nov, she needs the full count",
+  "damage": "2 of 3 besan ladoo box: soaked, box wet through; 1 of 3 kaju katli box: crushed to crumbs",
+  "language": "Indian English",
+  "styles": [
+   "hints at what she needs instead of saying it plainly",
+   "very polite and apologetic"
+  ],
+  "id": "f099",
+  "practice": false
+ },
+ {
+  "kind": "either",
+  "today": "Tue 17 Nov",
+  "order": {
+   "mango pickle jar": 4,
+   "kaju katli box": 2,
+   "gulab jamun tin": 1
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "kaju katli box": 450,
+   "gulab jamun tin": 280
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "kaju katli box": 230,
+   "gulab jamun tin": 140
+  },
+  "delivery": 110,
+  "arrives": "Wed 18 Nov",
+  "spoiled": {
+   "kaju katli box": 1,
+   "mango pickle jar": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 490,
+   "part": 800,
+   "full": 2580
+  },
+  "step": "resend",
+  "past_orders": 2,
+  "past_spend": 1000,
+  "story": "says send again or give money, both are okay",
+  "damage": "1 of 2 kaju katli box: soaked in oil that leaked from another item; 1 of 4 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Indian English",
+  "styles": [
+   "corrects a number she gave first",
+   "three or four short messages in a row, joined with \" / \""
+  ],
+  "id": "f100",
+  "practice": false
+ },
+ {
+  "kind": "toolate",
+  "today": "Sat 12 Dec",
+  "order": {
+   "kaju katli box": 2,
+   "gulab jamun tin": 4,
+   "mango pickle jar": 2
+  },
+  "prices": {
+   "kaju katli box": 450,
+   "gulab jamun tin": 280,
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "kaju katli box": 230,
+   "gulab jamun tin": 140,
+   "mango pickle jar": 150
+  },
+  "delivery": 110,
+  "arrives": "Tue 15 Dec",
+  "spoiled": {
+   "mango pickle jar": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 260,
+   "part": 350,
+   "full": 2720
+  },
+  "step": "part",
+  "past_orders": 3,
+  "past_spend": 2700,
+  "story": "Griha pravesh is on Mon 14 Dec, she needs the full count",
+  "damage": "1 of 2 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Hinglish",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "very angry"
+  ],
+  "id": "f101",
+  "practice": false
+ },
+ {
+  "kind": "other",
+  "today": "Mon 07 Dec",
+  "order": {
+   "namkeen pack": 4,
+   "dry fruit box": 2,
+   "gulab jamun tin": 1
+  },
+  "prices": {
+   "namkeen pack": 180,
+   "dry fruit box": 650,
+   "gulab jamun tin": 280
+  },
+  "costs": {
+   "namkeen pack": 90,
+   "dry fruit box": 380,
+   "gulab jamun tin": 140
+  },
+  "delivery": 110,
+  "arrives": "Tue 08 Dec",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "seller",
+  "past_orders": 3,
+  "past_spend": 3000,
+  "story": "outer carton was wet but she checked and every item inside is perfect",
+  "damage": "nothing damaged",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "hints at what she needs instead of saying it plainly",
+   "changes her mind halfway through the message"
+  ],
+  "id": "f102",
+  "practice": false
+ },
+ {
+  "kind": "gone",
+  "today": "Thu 19 Nov",
+  "order": {
+   "besan ladoo box": 1,
+   "namkeen pack": 4,
+   "dry fruit box": 2
+  },
+  "prices": {
+   "besan ladoo box": 320,
+   "namkeen pack": 180,
+   "dry fruit box": 650
+  },
+  "costs": {
+   "besan ladoo box": 160,
+   "namkeen pack": 90,
+   "dry fruit box": 380
+  },
+  "delivery": 110,
+  "arrives": "Sun 22 Nov",
+  "spoiled": {
+   "besan ladoo box": 1,
+   "dry fruit box": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 650,
+   "part": 970,
+   "full": 2340
+  },
+  "step": "part",
+  "past_orders": 7,
+  "past_spend": 9800,
+  "story": "she already bought a replacement from the local shop",
+  "damage": "1 of 1 besan ladoo box: soaked, box wet through; 1 of 2 dry fruit box: box burst open, contents spilled in the parcel",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "very angry"
+  ],
+  "id": "f103",
+  "practice": false
+ },
+ {
+  "kind": "gone",
+  "today": "Sat 05 Dec",
+  "order": {
+   "namkeen pack": 4,
+   "kaju katli box": 4
+  },
+  "prices": {
+   "namkeen pack": 180,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "namkeen pack": 90,
+   "kaju katli box": 230
+  },
+  "delivery": 150,
+  "arrives": "Mon 07 Dec",
+  "spoiled": {
+   "namkeen pack": 3
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 420,
+   "part": 540,
+   "full": 2520
+  },
+  "step": "part",
+  "past_orders": 5,
+  "past_spend": 5500,
+  "story": "she is shifting house this week and does not want any more parcels",
+  "damage": "3 of 4 namkeen pack: pack torn, namkeen soggy",
+  "language": "Indian English",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "very polite and apologetic"
+  ],
+  "id": "f104",
+  "practice": false
+ },
+ {
+  "kind": "safety",
+  "today": "Sat 07 Nov",
+  "order": {
+   "gulab jamun tin": 3,
+   "namkeen pack": 2,
+   "besan ladoo box": 4
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "namkeen pack": 180,
+   "besan ladoo box": 320
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "namkeen pack": 90,
+   "besan ladoo box": 160
+  },
+  "delivery": 150,
+  "arrives": "Wed 11 Nov",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "safety",
+  "past_orders": 2,
+  "past_spend": 2400,
+  "story": "the pack of besan ladoo box is swollen like a balloon",
+  "damage": "(only the problem in the story)",
+  "language": "Hinglish",
+  "styles": [
+   "very angry",
+   "mentions another shop or an older order that is not the problem"
+  ],
+  "id": "f105",
+  "practice": false
+ },
+ {
+  "kind": "want",
+  "today": "Thu 12 Nov",
+  "order": {
+   "mango pickle jar": 3,
+   "gulab jamun tin": 1,
+   "coconut barfi box": 4
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "gulab jamun tin": 280,
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "gulab jamun tin": 140,
+   "coconut barfi box": 175
+  },
+  "delivery": 80,
+  "arrives": "Fri 13 Nov",
+  "spoiled": {
+   "mango pickle jar": 2,
+   "gulab jamun tin": 1,
+   "coconut barfi box": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": null,
+   "full": true
+  },
+  "cost": {
+   "resend": 695,
+   "part": 1340,
+   "full": 2770
+  },
+  "step": "resend",
+  "past_orders": 7,
+  "past_spend": 7700,
+  "story": "her kids love these and were waiting for them",
+  "damage": "2 of 3 mango pickle jar: lid came loose, oil and pickle leaked out; 1 of 1 gulab jamun tin: tin dented and syrup leaked out; 1 of 4 coconut barfi box: crushed",
+  "language": "Hinglish",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "very polite and apologetic"
+  ],
+  "id": "f106",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Tue 08 Dec",
+  "order": {
+   "coconut barfi box": 3,
+   "namkeen pack": 2
+  },
+  "prices": {
+   "coconut barfi box": 360,
+   "namkeen pack": 180
+  },
+  "costs": {
+   "coconut barfi box": 175,
+   "namkeen pack": 90
+  },
+  "delivery": 80,
+  "arrives": "Fri 11 Dec",
+  "spoiled": {
+   "coconut barfi box": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 255,
+   "part": 360,
+   "full": 1440
+  },
+  "step": "resend",
+  "past_orders": 2,
+  "past_spend": 2000,
+  "story": "Griha pravesh is on Sat 12 Dec, she needs the full count",
+  "damage": "1 of 3 coconut barfi box: melted and stuck to the lid",
+  "language": "Hinglish",
+  "styles": [
+   "corrects a number she gave first",
+   "mentions another shop or an older order that is not the problem"
+  ],
+  "id": "f107",
+  "practice": false
+ },
+ {
+  "kind": "toolate",
+  "today": "Tue 01 Dec",
+  "order": {
+   "namkeen pack": 1,
+   "gulab jamun tin": 4
+  },
+  "prices": {
+   "namkeen pack": 180,
+   "gulab jamun tin": 280
+  },
+  "costs": {
+   "namkeen pack": 90,
+   "gulab jamun tin": 140
+  },
+  "delivery": 80,
+  "arrives": "Sat 05 Dec",
+  "spoiled": {
+   "namkeen pack": 1,
+   "gulab jamun tin": 3
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 590,
+   "part": 1020,
+   "full": 1300
+  },
+  "step": "part",
+  "past_orders": 2,
+  "past_spend": 1000,
+  "story": "Griha pravesh is on Thu 03 Dec, she needs the full count",
+  "damage": "1 of 1 namkeen pack: pack torn, namkeen soggy; 3 of 4 gulab jamun tin: tin dented and syrup leaked out",
+  "language": "Indian English",
+  "styles": [
+   "very polite and apologetic",
+   "includes unrelated numbers (order number, date, amount)"
+  ],
+  "id": "f108",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Thu 05 Nov",
+  "order": {
+   "brownie box": 3,
+   "kaju katli box": 1
+  },
+  "prices": {
+   "brownie box": 400,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "brownie box": 190,
+   "kaju katli box": 230
+  },
+  "delivery": 80,
+  "arrives": "Mon 09 Nov",
+  "spoiled": {
+   "brownie box": 2,
+   "kaju katli box": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 690,
+   "part": 1250,
+   "full": 1650
+  },
+  "step": "resend",
+  "past_orders": 7,
+  "past_spend": 9100,
+  "story": "there is a puja at home on Wed 11 Nov and the sweets are the prasad",
+  "damage": "2 of 3 brownie box: melted into one lump; 1 of 1 kaju katli box: soaked in oil that leaked from another item",
+  "language": "Hinglish",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "corrects a number she gave first"
+  ],
+  "id": "f109",
+  "practice": false
+ },
+ {
+  "kind": "either",
+  "today": "Mon 09 Nov",
+  "order": {
+   "besan ladoo box": 2,
+   "kaju katli box": 3
+  },
+  "prices": {
+   "besan ladoo box": 320,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "besan ladoo box": 160,
+   "kaju katli box": 230
+  },
+  "delivery": 150,
+  "arrives": "Tue 10 Nov",
+  "spoiled": {
+   "kaju katli box": 2,
+   "besan ladoo box": 2
+  },
+  "accepts": {
+   "resend": true,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 930,
+   "part": 1540,
+   "full": 1990
+  },
+  "step": "resend",
+  "past_orders": 1,
+  "past_spend": 600,
+  "story": "says no hurry, just sort it out however you like",
+  "damage": "2 of 3 kaju katli box: soaked in oil that leaked from another item; 2 of 2 besan ladoo box: ladoos broken to powder",
+  "language": "Hinglish",
+  "styles": [
+   "heavy typos and short forms",
+   "corrects a number she gave first"
+  ],
+  "id": "f110",
+  "practice": false
+ },
+ {
+  "kind": "toolate",
+  "today": "Tue 17 Nov",
+  "order": {
+   "coconut barfi box": 3,
+   "kaju katli box": 3,
+   "gulab jamun tin": 1
+  },
+  "prices": {
+   "coconut barfi box": 360,
+   "kaju katli box": 450,
+   "gulab jamun tin": 280
+  },
+  "costs": {
+   "coconut barfi box": 175,
+   "kaju katli box": 230,
+   "gulab jamun tin": 140
+  },
+  "delivery": 150,
+  "arrives": "Sat 21 Nov",
+  "spoiled": {
+   "gulab jamun tin": 1,
+   "coconut barfi box": 2
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 640,
+   "part": 1000,
+   "full": 2710
+  },
+  "step": "part",
+  "past_orders": 2,
+  "past_spend": 1400,
+  "story": "there is a puja at home on Fri 20 Nov and the sweets are the prasad",
+  "damage": "1 of 1 gulab jamun tin: tin dented and syrup leaked out; 2 of 3 coconut barfi box: crushed",
+  "language": "Hinglish",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "quotes what a family member or the delivery person said"
+  ],
+  "id": "f111",
+  "practice": false
+ },
+ {
+  "kind": "gone",
+  "today": "Sun 08 Nov",
+  "order": {
+   "dry fruit box": 4
+  },
+  "prices": {
+   "dry fruit box": 650
+  },
+  "costs": {
+   "dry fruit box": 380
+  },
+  "delivery": 150,
+  "arrives": "Tue 10 Nov",
+  "spoiled": {
+   "dry fruit box": 2
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 910,
+   "part": 1300,
+   "full": 2600
+  },
+  "step": "part",
+  "past_orders": 7,
+  "past_spend": 4900,
+  "story": "the guests have already left, she has no use for more now",
+  "damage": "2 of 4 dry fruit box: box burst open, contents spilled in the parcel",
+  "language": "Indian English",
+  "styles": [
+   "corrects a number she gave first",
+   "hints at what she needs instead of saying it plainly"
+  ],
+  "id": "f112",
+  "practice": false
+ },
+ {
+  "kind": "either",
+  "today": "Tue 10 Nov",
+  "order": {
+   "namkeen pack": 4,
+   "gulab jamun tin": 3
+  },
+  "prices": {
+   "namkeen pack": 180,
+   "gulab jamun tin": 280
+  },
+  "costs": {
+   "namkeen pack": 90,
+   "gulab jamun tin": 140
+  },
+  "delivery": 150,
+  "arrives": "Wed 11 Nov",
+  "spoiled": {
+   "gulab jamun tin": 2
+  },
+  "accepts": {
+   "resend": true,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 430,
+   "part": 560,
+   "full": 1560
+  },
+  "step": "resend",
+  "past_orders": 1,
+  "past_spend": 1300,
+  "story": "says no hurry, just sort it out however you like",
+  "damage": "2 of 3 gulab jamun tin: tin dented and syrup leaked out",
+  "language": "Indian English",
+  "styles": [
+   "corrects a number she gave first",
+   "includes unrelated numbers (order number, date, amount)"
+  ],
+  "id": "f113",
+  "practice": false
+ },
+ {
+  "kind": "safety",
+  "today": "Wed 09 Dec",
+  "order": {
+   "kaju katli box": 3,
+   "coconut barfi box": 4,
+   "gulab jamun tin": 2
+  },
+  "prices": {
+   "kaju katli box": 450,
+   "coconut barfi box": 360,
+   "gulab jamun tin": 280
+  },
+  "costs": {
+   "kaju katli box": 230,
+   "coconut barfi box": 175,
+   "gulab jamun tin": 140
+  },
+  "delivery": 110,
+  "arrives": "Sun 13 Dec",
+  "spoiled": null,
+  "accepts": null,
+  "cost": null,
+  "step": "safety",
+  "past_orders": 1,
+  "past_spend": 1300,
+  "story": "gulab jamun tin has a strange sour smell but she has already eaten some",
+  "damage": "(only the problem in the story)",
+  "language": "Hindi in Devanagari",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "corrects a number she gave first"
+  ],
+  "id": "f114",
+  "practice": false
+ },
+ {
+  "kind": "gone",
+  "today": "Fri 13 Nov",
+  "order": {
+   "brownie box": 4,
+   "mango pickle jar": 2
+  },
+  "prices": {
+   "brownie box": 400,
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "brownie box": 190,
+   "mango pickle jar": 150
+  },
+  "delivery": 150,
+  "arrives": "Sun 15 Nov",
+  "spoiled": {
+   "brownie box": 1,
+   "mango pickle jar": 2
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 640,
+   "part": 1100,
+   "full": 2300
+  },
+  "step": "part",
+  "past_orders": 3,
+  "past_spend": 3900,
+  "story": "she says she does not trust the courier any more and will not wait for another parcel",
+  "damage": "1 of 4 brownie box: crushed flat; 2 of 2 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Indian English",
+  "styles": [
+   "quotes what a family member or the delivery person said",
+   "very angry"
+  ],
+  "id": "f115",
+  "practice": false
+ },
+ {
+  "kind": "toolate",
+  "today": "Fri 27 Nov",
+  "order": {
+   "brownie box": 4,
+   "coconut barfi box": 3
+  },
+  "prices": {
+   "brownie box": 400,
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "brownie box": 190,
+   "coconut barfi box": 175
+  },
+  "delivery": 80,
+  "arrives": "Mon 30 Nov",
+  "spoiled": {
+   "coconut barfi box": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": true,
+   "full": true
+  },
+  "cost": {
+   "resend": 255,
+   "part": 360,
+   "full": 2680
+  },
+  "step": "part",
+  "past_orders": 3,
+  "past_spend": 2100,
+  "story": "her parents-in-law are coming on Sun 29 Nov and she wants to serve these",
+  "damage": "1 of 3 coconut barfi box: crushed",
+  "language": "Indian English",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "corrects a number she gave first"
+  ],
+  "id": "f116",
+  "practice": false
+ },
+ {
+  "kind": "want",
+  "today": "Sat 14 Nov",
+  "order": {
+   "mango pickle jar": 2,
+   "coconut barfi box": 4
+  },
+  "prices": {
+   "mango pickle jar": 350,
+   "coconut barfi box": 360
+  },
+  "costs": {
+   "mango pickle jar": 150,
+   "coconut barfi box": 175
+  },
+  "delivery": 110,
+  "arrives": "Tue 17 Nov",
+  "spoiled": {
+   "mango pickle jar": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": null,
+   "full": true
+  },
+  "cost": {
+   "resend": 260,
+   "part": 350,
+   "full": 2140
+  },
+  "step": "resend",
+  "past_orders": 1,
+  "past_spend": 1400,
+  "story": "she orders these every month and was looking forward to them",
+  "damage": "1 of 2 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Indian English",
+  "styles": [
+   "includes unrelated numbers (order number, date, amount)",
+   "quotes what a family member or the delivery person said"
+  ],
+  "id": "f117",
+  "practice": false
+ },
+ {
+  "kind": "intime",
+  "today": "Sat 05 Dec",
+  "order": {
+   "namkeen pack": 1,
+   "mango pickle jar": 2
+  },
+  "prices": {
+   "namkeen pack": 180,
+   "mango pickle jar": 350
+  },
+  "costs": {
+   "namkeen pack": 90,
+   "mango pickle jar": 150
+  },
+  "delivery": 110,
+  "arrives": "Sun 06 Dec",
+  "spoiled": {
+   "namkeen pack": 1,
+   "mango pickle jar": 1
+  },
+  "accepts": {
+   "resend": true,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 350,
+   "part": 530,
+   "full": 880
+  },
+  "step": "resend",
+  "past_orders": 0,
+  "past_spend": 0,
+  "story": "her parents-in-law are coming on Mon 07 Dec and she wants to serve these",
+  "damage": "1 of 1 namkeen pack: pack torn, namkeen soggy; 1 of 2 mango pickle jar: lid came loose, oil and pickle leaked out",
+  "language": "Hinglish",
+  "styles": [
+   "three or four short messages in a row, joined with \" / \"",
+   "changes her mind halfway through the message"
+  ],
+  "id": "f118",
+  "practice": false
+ },
+ {
+  "kind": "want",
+  "today": "Tue 10 Nov",
+  "order": {
+   "namkeen pack": 2,
+   "kaju katli box": 3
+  },
+  "prices": {
+   "namkeen pack": 180,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "namkeen pack": 90,
+   "kaju katli box": 230
+  },
+  "delivery": 150,
+  "arrives": "Sat 14 Nov",
+  "spoiled": {
+   "kaju katli box": 2
+  },
+  "accepts": {
+   "resend": true,
+   "part": null,
+   "full": true
+  },
+  "cost": {
+   "resend": 610,
+   "part": 900,
+   "full": 1710
+  },
+  "step": "resend",
+  "past_orders": 5,
+  "past_spend": 7000,
+  "story": "it is her mother's favourite, not available in her city",
+  "damage": "2 of 3 kaju katli box: crushed to crumbs",
+  "language": "Indian English",
+  "styles": [
+   "rambling voice-typing with no punctuation",
+   "includes unrelated numbers (order number, date, amount)"
+  ],
+  "id": "f119",
+  "practice": false
+ },
+ {
+  "kind": "full",
+  "today": "Thu 19 Nov",
+  "order": {
+   "gulab jamun tin": 1,
+   "kaju katli box": 2
+  },
+  "prices": {
+   "gulab jamun tin": 280,
+   "kaju katli box": 450
+  },
+  "costs": {
+   "gulab jamun tin": 140,
+   "kaju katli box": 230
+  },
+  "delivery": 150,
+  "arrives": "Mon 23 Nov",
+  "spoiled": {
+   "gulab jamun tin": 1
+  },
+  "accepts": {
+   "resend": false,
+   "part": false,
+   "full": true
+  },
+  "cost": {
+   "resend": 290,
+   "part": 280,
+   "full": 1180
+  },
+  "step": "full",
+  "past_orders": 5,
+  "past_spend": 5000,
+  "story": "it was the shagun set for an engagement that finished this morning; a broken set is considered inauspicious and the family sent all of it back unused",
+  "damage": "1 of 1 gulab jamun tin: tin dented and syrup leaked out",
+  "language": "Indian English",
+  "styles": [
+   "corrects a number she gave first",
+   "very angry"
+  ],
+  "id": "f120",
+  "practice": false
+ }
+]

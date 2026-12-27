@@ -1,0 +1,5 @@
+rule, bad batch at 0.1 normal shops with a false alarm in 6 months 6.2% | bad batch noticed 21.8% | before sold out 4.8% | average packs held back 0.4 of 40
+rule, bad batch at 0.2 normal shops with a false alarm in 6 months 5.7% | bad batch noticed 83.5% | before sold out 30.3% | average packs held back 2.5 of 40
+rule, bad batch at 0.4 normal shops with a false alarm in 6 months 6.3% | bad batch noticed 100.0% | before sold out 84.0% | average packs held back 9.4 of 40
+warn at 2nd claim    normal shops with a false alarm in 6 months 100.0% | bad batch noticed 99.8% | before sold out 91.4% | average packs held back 12.9 of 40
+warn at every claim  normal shops with a false alarm in 6 months 100.0% | bad batch noticed 100.0% | before sold out 98.6% | average packs held back 19.4 of 40

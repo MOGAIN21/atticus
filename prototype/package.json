@@ -1,0 +1,24 @@
+{
+  "name": "atticus-prototype",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@razorpay/blade": "^12.131.0",
+    "@razorpay/i18nify-js": "^1.14.0",
+    "@razorpay/i18nify-react": "^4.0.12",
+    "@vitejs/plugin-react": "^4.7.0",
+    "framer-motion": "^11.18.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-hot-toast": "^2.4.1",
+    "styled-components": "^5.3.11",
+    "vite": "^6.4.6",
+    "vite-plugin-singlefile": "^2.3.4",
+    "wavesurfer.js": "^8.1.6"
+  }
+}

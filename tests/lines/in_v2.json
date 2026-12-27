@@ -1,0 +1,703 @@
+[
+ {
+  "id": "f063",
+  "today": "Sat 21 Nov",
+  "arrived_fine": {
+   "kaju katli box": 2,
+   "gulab jamun tin": 1
+  },
+  "arrived_spoiled": {
+   "mango pickle jar": 3,
+   "gulab jamun tin": 1,
+   "kaju katli box": 1
+  },
+  "new_parcel_would_arrive": "Tue 24 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 930,
+   "refund_spoiled_items": 1780,
+   "refund_everything": 2960
+  },
+  "buyer_history": {
+   "past_orders": 7,
+   "spent_before_in_rupees": 7700
+  },
+  "message": "sry to bothr u ji, smal prblm h. 3 me se 3 mango pickle jar k dhakkan loose the, oil or achar bahr aa gya. 2 me se 1 gulab jamun tin dab gya h syrup leak, or 3 me se 1 kaju katli box pura chura ho gya. wed 25 ko ofice party h uske liye the, plz dekh lijiye na, sry agn 🙏"
+ },
+ {
+  "id": "f064",
+  "today": "Wed 02 Dec",
+  "arrived_fine": {
+   "kaju katli box": 1
+  },
+  "arrived_spoiled": {
+   "kaju katli box": 1
+  },
+  "new_parcel_would_arrive": "Fri 04 Dec",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 310,
+   "refund_spoiled_items": 450,
+   "refund_everything": 900
+  },
+  "buyer_history": {
+   "past_orders": 3,
+   "spent_before_in_rupees": 3000
+  },
+  "message": "hii 2 me se 1 kaju katli ka dabba pura chura ho gya h.. kl m 1 mahine k liye bahr ja ri hu to aaj hi kch.. nhi rhne do, aaj ka b pkka nhi, bs aap dekh lo kya krna h kl se m yha nhi milungi"
+ },
+ {
+  "id": "f065",
+  "today": "Wed 04 Nov",
+  "arrived_fine": {
+   "dry fruit box": 1,
+   "gulab jamun tin": 3
+  },
+  "arrived_spoiled": {
+   "dry fruit box": 2,
+   "mango pickle jar": 1
+  },
+  "new_parcel_would_arrive": "Sat 07 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 990,
+   "refund_spoiled_items": 1650,
+   "refund_everything": 3140
+  },
+  "buyer_history": {
+   "past_orders": 1,
+   "spent_before_in_rupees": 1400
+  },
+  "message": "Hello, order #4821 arrived today. The delivery boy himself said \"madam, something is leaking inside\". 2 of the 3 dry fruit boxes had burst open with everything spilled in the parcel, and the 1 mango pickle jar (1 out of 1) had a loose lid with oil and pickle all over. I paid Rs 2,140 on 1st Nov. Do whatever you think is right, I just want this settled."
+ },
+ {
+  "id": "f067",
+  "today": "Sun 08 Nov",
+  "arrived_fine": {
+   "kaju katli box": 2
+  },
+  "arrived_spoiled": {
+   "kaju katli box": 1,
+   "besan ladoo box": 1
+  },
+  "new_parcel_would_arrive": "Thu 12 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 470,
+   "refund_spoiled_items": 770,
+   "refund_everything": 1670
+  },
+  "buyer_history": {
+   "past_orders": 1,
+   "spent_before_in_rupees": 1400
+  },
+  "message": "Ye kya bheja hai aapne?? 3 me se 2 kaju katli ke box.. nahi, 1 box, 3 me se 1 poora chura hai, aur jo 1 besan ladoo ka box tha uske saare ladoo powder ban gaye! Mere husband already bahar se kuch aur le aaye, itna bekaar experience."
+ },
+ {
+  "id": "f068",
+  "today": "Mon 09 Nov",
+  "arrived_fine": {
+   "gulab jamun tin": 3,
+   "mango pickle jar": 1
+  },
+  "arrived_spoiled": {
+   "brownie box": 4
+  },
+  "new_parcel_would_arrive": "Tue 10 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 870,
+   "refund_spoiled_items": 1600,
+   "refund_everything": 2790
+  },
+  "buyer_history": {
+   "past_orders": 0,
+   "spent_before_in_rupees": 0
+  },
+  "message": "hi so last time I had ordered from some other sweet shop near my office and it was just okay but yours is really good the ones that survived taste great only thing is all 4 of the 4 brownie boxes came crushed flat and I just want my full lot of them"
+ },
+ {
+  "id": "f070",
+  "today": "Wed 02 Dec",
+  "arrived_fine": {
+   "gulab jamun tin": 3,
+   "mango pickle jar": 1
+  },
+  "arrived_spoiled": {
+   "gulab jamun tin": 1
+  },
+  "new_parcel_would_arrive": "Sun 06 Dec",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 220,
+   "refund_spoiled_items": 280,
+   "refund_everything": 1470
+  },
+  "buyer_history": {
+   "past_orders": 2,
+   "spent_before_in_rupees": 1000
+  },
+  "message": "Hello, my neighbour swears by the shop down our lane, but I still ordered from you. When the parcel came my son said, \"Mumma, this one is sticky all over.\" 1 of the 4 gulab jamun tins is dented and the syrup has leaked out. I've already picked up a replacement from the local shop."
+ },
+ {
+  "id": "f073",
+  "today": "Fri 13 Nov",
+  "arrived_fine": {
+   "coconut barfi box": 2,
+   "brownie box": 1
+  },
+  "arrived_spoiled": {
+   "brownie box": 1,
+   "coconut barfi box": 2
+  },
+  "new_parcel_would_arrive": "Sun 15 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 650,
+   "refund_spoiled_items": 1120,
+   "refund_everything": 2240
+  },
+  "buyer_history": {
+   "past_orders": 1,
+   "spent_before_in_rupees": 1200
+  },
+  "message": "भइया माफ़ करना आपको परेसान कर रही हु 🙏 2 मेसे 1 ब्रावनी बॉक्स पुरा पिचक गया ह औऱ 4 मेसे 2 कोकोनट बर्फी के डब्बे पिघल के ढक्कन मे चिपक गए। हर महिने मंगाती हु, इस बार भी बडा इंतजार था जी"
+ },
+ {
+  "id": "f074",
+  "today": "Wed 25 Nov",
+  "arrived_fine": {
+   "kaju katli box": 2,
+   "brownie box": 4
+  },
+  "arrived_spoiled": {
+   "kaju katli box": 2
+  },
+  "new_parcel_would_arrive": "Thu 26 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 570,
+   "refund_spoiled_items": 900,
+   "refund_everything": 3400
+  },
+  "buyer_history": {
+   "past_orders": 1,
+   "spent_before_in_rupees": 1100
+  },
+  "message": "hello woh boss ke farewell ke liye gift liya tha order 3092 aur 4 me se 2 kaju katli box bilkul chura ho gaye the farewell toh ho bhi gaya mujhe 1800 rupaye laga ke poora dusra gift kharidna pada"
+ },
+ {
+  "id": "f076",
+  "today": "Thu 05 Nov",
+  "arrived_fine": {
+   "gulab jamun tin": 3
+  },
+  "arrived_spoiled": {
+   "coconut barfi box": 3
+  },
+  "new_parcel_would_arrive": "Mon 09 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 605,
+   "refund_spoiled_items": 1080,
+   "refund_everything": 1920
+  },
+  "buyer_history": {
+   "past_orders": 2,
+   "spent_before_in_rupees": 1800
+  },
+  "message": "kl fri ko mere sas sasur aa rhe h or unko ye serve krna tha. 2 cocnut barfi box.. nhi sry 3 me se 3 box melt hoke dhakkan pe chipk gye h 😣 ab kya kru"
+ },
+ {
+  "id": "f077",
+  "today": "Tue 03 Nov",
+  "arrived_fine": {
+   "gulab jamun tin": 2
+  },
+  "arrived_spoiled": {
+   "gulab jamun tin": 2
+  },
+  "new_parcel_would_arrive": "Fri 06 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 390,
+   "refund_spoiled_items": 560,
+   "refund_everything": 1120
+  },
+  "buyer_history": {
+   "past_orders": 1,
+   "spent_before_in_rupees": 800
+  },
+  "message": "hi it was one wedding gift hamper and 2 of the 4 gulab jamun tins came dented with syrup leaked out and the wedding was yesterday so I had to go empty handed last Diwali your tins were perfectly fine so I really did not expect this"
+ },
+ {
+  "id": "f080",
+  "today": "Sun 08 Nov",
+  "arrived_fine": {
+   "kaju katli box": 2
+  },
+  "arrived_spoiled": {
+   "besan ladoo box": 1
+  },
+  "new_parcel_would_arrive": "Mon 09 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 270,
+   "refund_spoiled_items": 320,
+   "refund_everything": 1220
+  },
+  "buyer_history": {
+   "past_orders": 3,
+   "spent_before_in_rupees": 2100
+  },
+  "message": "Hi, order 5567 reached today, on the 8th. My husband opened it and said, \"These aren't ladoos, this is powder.\" The 1 besan ladoo box, 1 out of 1, is completely broken up, and I had got these for my son's birthday this Wednesday."
+ },
+ {
+  "id": "f084",
+  "today": "Wed 09 Dec",
+  "arrived_fine": {
+   "mango pickle jar": 1,
+   "kaju katli box": 1
+  },
+  "arrived_spoiled": {
+   "mango pickle jar": 1,
+   "kaju katli box": 1
+  },
+  "new_parcel_would_arrive": "Sat 12 Dec",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 490,
+   "refund_spoiled_items": 800,
+   "refund_everything": 1600
+  },
+  "buyer_history": {
+   "past_orders": 3,
+   "spent_before_in_rupees": 4200
+  },
+  "message": "hello parcel aa gaya hai / 2 me se 1 mango pickle jar ka dhakkan dheela tha saara tel aur achar bahar aa gaya / aur 2 me se 1 kaju katli box poora chura ho gaya hai / parso friday ko didi ke ghar le ke jaana hai yeh sab"
+ },
+ {
+  "id": "f085",
+  "today": "Fri 27 Nov",
+  "arrived_fine": {
+   "brownie box": 3,
+   "mango pickle jar": 2
+  },
+  "arrived_spoiled": {
+   "mango pickle jar": 1
+  },
+  "new_parcel_would_arrive": "Tue 01 Dec",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 300,
+   "refund_spoiled_items": 350,
+   "refund_everything": 2250
+  },
+  "buyer_history": {
+   "past_orders": 5,
+   "spent_before_in_rupees": 6000
+  },
+  "message": "Hi, delivery wale bhaiya bole \"madam parcel neeche se chipchipa lag raha hai\". Dekha toh 3 me se 1 mango pickle jar ka lid loose tha, oil aur achar leak ho gaya. Order 8841, amount 2,310. Yeh boxes agle Wednesday, 2 Dec ki office party ke liye hain."
+ },
+ {
+  "id": "f087",
+  "today": "Sat 05 Dec",
+  "arrived_fine": {
+   "dry fruit box": 2,
+   "gulab jamun tin": 3
+  },
+  "arrived_spoiled": {
+   "gulab jamun tin": 1
+  },
+  "new_parcel_would_arrive": "Tue 08 Dec",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 220,
+   "refund_spoiled_items": 280,
+   "refund_everything": 2420
+  },
+  "buyer_history": {
+   "past_orders": 0,
+   "spent_before_in_rupees": 0
+  },
+  "message": "so my daughter saw the parcel first and shouted \"mummy it's leaking\" and yes 1 of the 4 gulab jamun tins is dented and the syrup has come out I order these every single month and I was really looking forward to them this time also"
+ },
+ {
+  "id": "f088",
+  "today": "Thu 26 Nov",
+  "arrived_fine": {
+   "kaju katli box": 3
+  },
+  "arrived_spoiled": {
+   "coconut barfi box": 1
+  },
+  "new_parcel_would_arrive": "Fri 27 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 285,
+   "refund_spoiled_items": 360,
+   "refund_everything": 1710
+  },
+  "buyer_history": {
+   "past_orders": 3,
+   "spent_before_in_rupees": 4200
+  },
+  "message": "नमस्ते जी, आपको कष्ट देने के लिए क्षमा चाहती हूँ 🙏 1 में से 1 कोकोनट बर्फी का डिब्बा पिचका हुआ पहुँचा है। आप चाहें तो दूसरा भेज दीजिए या पैसे लौटा दीजिए, मेरे लिए दोनों ठीक हैं।"
+ },
+ {
+  "id": "f089",
+  "today": "Mon 23 Nov",
+  "arrived_fine": {
+   "namkeen pack": 1,
+   "mango pickle jar": 4
+  },
+  "arrived_spoiled": {
+   "namkeen pack": 3
+  },
+  "new_parcel_would_arrive": "Tue 24 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 380,
+   "refund_spoiled_items": 540,
+   "refund_everything": 2120
+  },
+  "buyer_history": {
+   "past_orders": 5,
+   "spent_before_in_rupees": 6000
+  },
+  "message": "4 me se 3 namkeen pack fate hue the, namkeen puri soggy.. ye ek hi gift hamper tha clint k liye, aaj dena tha. socha baki de du.. pr nhi, adhura hamper kese deti, to mere liye pura hi bekar ho gya"
+ },
+ {
+  "id": "f091",
+  "today": "Wed 11 Nov",
+  "arrived_fine": {
+   "gulab jamun tin": 2,
+   "mango pickle jar": 1
+  },
+  "arrived_spoiled": {
+   "gulab jamun tin": 1
+  },
+  "new_parcel_would_arrive": "Fri 13 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 290,
+   "refund_spoiled_items": 280,
+   "refund_everything": 1190
+  },
+  "buyer_history": {
+   "past_orders": 0,
+   "spent_before_in_rupees": 0
+  },
+  "message": "hi boss ke farewell wala order tha / 2 gulab jamun tin kharab.. sorry 3 me se 1 tin dented tha aur syrup leak ho gaya / farewell toh ho gaya ab / mujhe doosra poora gift kharidna pada"
+ },
+ {
+  "id": "f092",
+  "today": "Sun 29 Nov",
+  "arrived_fine": {
+   "coconut barfi box": 1
+  },
+  "arrived_spoiled": {
+   "coconut barfi box": 2,
+   "mango pickle jar": 1
+  },
+  "new_parcel_would_arrive": "Wed 02 Dec",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 610,
+   "refund_spoiled_items": 1070,
+   "refund_everything": 1430
+  },
+  "buyer_history": {
+   "past_orders": 5,
+   "spent_before_in_rupees": 7000
+  },
+  "message": "This is absolutely unacceptable! 2 of 3 coconut barfi boxes are crushed and the 1 pickle jar out of 1 had a loose lid, oil and pickle everywhere! I'm supposed to carry these to my sister's place on Thursday, the 3rd. Even the roadside shop near me packs better than this."
+ },
+ {
+  "id": "f094",
+  "today": "Thu 26 Nov",
+  "arrived_fine": {
+   "namkeen pack": 2,
+   "dry fruit box": 3,
+   "gulab jamun tin": 1
+  },
+  "arrived_spoiled": {
+   "namkeen pack": 1,
+   "gulab jamun tin": 2
+  },
+  "new_parcel_would_arrive": "Mon 30 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 520,
+   "refund_spoiled_items": 740,
+   "refund_everything": 3330
+  },
+  "buyer_history": {
+   "past_orders": 0,
+   "spent_before_in_rupees": 0
+  },
+  "message": "hi order 2957 came today 26th and 1 of the 3 namkeen packs is torn and the namkeen has gone soggy and 2 of the 3 gulab jamun tins are dented with syrup leaked out we have a puja at home tomorrow and these sweets are the prasad"
+ },
+ {
+  "id": "f095",
+  "today": "Fri 06 Nov",
+  "arrived_fine": {
+   "dry fruit box": 1
+  },
+  "arrived_spoiled": {
+   "mango pickle jar": 3
+  },
+  "new_parcel_would_arrive": "Mon 09 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 530,
+   "refund_spoiled_items": 1050,
+   "refund_everything": 1700
+  },
+  "buyer_history": {
+   "past_orders": 0,
+   "spent_before_in_rupees": 0
+  },
+  "message": "भैया आम के अचार के 3 में से 3 जार के ढक्कन ढीले निकले / सारा तेल और अचार बह गया है / इसी हफ्ते मेरी घर शिफ्टिंग है / तो अब और कोई पार्सल मत भेजना मुझे नहीं चाहिए"
+ },
+ {
+  "id": "f097",
+  "today": "Wed 11 Nov",
+  "arrived_fine": {
+   "mango pickle jar": 1,
+   "namkeen pack": 2,
+   "besan ladoo box": 2
+  },
+  "arrived_spoiled": {
+   "namkeen pack": 1,
+   "mango pickle jar": 2
+  },
+  "new_parcel_would_arrive": "Sat 14 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 500,
+   "refund_spoiled_items": 880,
+   "refund_everything": 2230
+  },
+  "buyer_history": {
+   "past_orders": 0,
+   "spent_before_in_rupees": 0
+  },
+  "message": "so the parcel came and 1 of the 3 namkeen packs is torn and soggy and 2 of the 3 mango pickle jars had loose lids with oil and pickle leaked out and the thing is our office party is day after tomorrow on Friday and everyone is expecting me to bring the stuff"
+ },
+ {
+  "id": "f098",
+  "today": "Fri 20 Nov",
+  "arrived_fine": {
+   "kaju katli box": 2,
+   "mango pickle jar": 2
+  },
+  "arrived_spoiled": {
+   "kaju katli box": 2,
+   "mango pickle jar": 2
+  },
+  "new_parcel_would_arrive": "Mon 23 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 840,
+   "refund_spoiled_items": 1600,
+   "refund_everything": 3200
+  },
+  "buyer_history": {
+   "past_orders": 5,
+   "spent_before_in_rupees": 5000
+  },
+  "message": "भैया मेरी मम्मी ने डिब्बे खोलते ही कहा \"ये तो सब चूरा है\"। 4 में से 2 काजू कतली के डिब्बे पूरे चूर हो गए और 4 में से 2 अचार के जार का ढक्कन ढीला था, तेल-अचार बह गया। ऑर्डर 4416, 2,850 रुपये का। परसों रविवार को मेरे बेटे का जन्मदिन है, मिठाई उसी के लिए थी।"
+ },
+ {
+  "id": "f099",
+  "today": "Sat 21 Nov",
+  "arrived_fine": {
+   "kaju katli box": 2,
+   "besan ladoo box": 1
+  },
+  "arrived_spoiled": {
+   "besan ladoo box": 2,
+   "kaju katli box": 1
+  },
+  "new_parcel_would_arrive": "Mon 23 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 660,
+   "refund_spoiled_items": 1090,
+   "refund_everything": 2310
+  },
+  "buyer_history": {
+   "past_orders": 0,
+   "spent_before_in_rupees": 0
+  },
+  "message": "Hello ji, so sorry to trouble you. 2 of the 3 besan ladoo boxes are soaked, wet right through, and 1 of the 3 kaju katli boxes is crushed to crumbs. Our griha pravesh is on Tuesday the 24th and I had counted every box for it 🙏"
+ },
+ {
+  "id": "f100",
+  "today": "Tue 17 Nov",
+  "arrived_fine": {
+   "mango pickle jar": 3,
+   "kaju katli box": 1,
+   "gulab jamun tin": 1
+  },
+  "arrived_spoiled": {
+   "kaju katli box": 1,
+   "mango pickle jar": 1
+  },
+  "new_parcel_would_arrive": "Wed 18 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 490,
+   "refund_spoiled_items": 800,
+   "refund_everything": 2580
+  },
+  "buyer_history": {
+   "past_orders": 2,
+   "spent_before_in_rupees": 1000
+  },
+  "message": "Hi, parcel received / 2 of the kaju katli boxes.. sorry, 1 of the 2 is soaked in oil leaked from something else / and 1 of the 4 mango pickle jars had a loose lid, oil and pickle came out / you can send again or give the money back, both are okay with me"
+ },
+ {
+  "id": "f101",
+  "today": "Sat 12 Dec",
+  "arrived_fine": {
+   "kaju katli box": 2,
+   "gulab jamun tin": 4,
+   "mango pickle jar": 1
+  },
+  "arrived_spoiled": {
+   "mango pickle jar": 1
+  },
+  "new_parcel_would_arrive": "Tue 15 Dec",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 260,
+   "refund_spoiled_items": 350,
+   "refund_everything": 2720
+  },
+  "buyer_history": {
+   "past_orders": 3,
+   "spent_before_in_rupees": 2700
+  },
+  "message": "yeh kaisi packing hai?? / 2 me se 1 mango pickle jar ka dhakkan khula, sara tel aur achar bahar! / Monday 14 ko griha pravesh hai mera / mujhe poori ginti chahiye, samjhe aap?"
+ },
+ {
+  "id": "f103",
+  "today": "Thu 19 Nov",
+  "arrived_fine": {
+   "namkeen pack": 4,
+   "dry fruit box": 1
+  },
+  "arrived_spoiled": {
+   "besan ladoo box": 1,
+   "dry fruit box": 1
+  },
+  "new_parcel_would_arrive": "Sun 22 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 650,
+   "refund_spoiled_items": 970,
+   "refund_everything": 2340
+  },
+  "buyer_history": {
+   "past_orders": 7,
+   "spent_before_in_rupees": 9800
+  },
+  "message": "ये क्या हाल करके भेजा है 1 में से 1 बेसन लड्डू का डिब्बा पूरा गीला और 2 में से 1 ड्राई फ्रूट बॉक्स फटा हुआ सारा सामान पार्सल में बिखरा पड़ा है बहुत ही घटिया मुझे तो मोहल्ले की दुकान से दूसरा खरीदना पड़ा"
+ },
+ {
+  "id": "f104",
+  "today": "Sat 05 Dec",
+  "arrived_fine": {
+   "namkeen pack": 1,
+   "kaju katli box": 4
+  },
+  "arrived_spoiled": {
+   "namkeen pack": 3
+  },
+  "new_parcel_would_arrive": "Mon 07 Dec",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 420,
+   "refund_spoiled_items": 540,
+   "refund_everything": 2520
+  },
+  "buyer_history": {
+   "past_orders": 5,
+   "spent_before_in_rupees": 5500
+  },
+  "message": "hello so sorry to trouble you but 3 of the 4 namkeen packs came torn and the namkeen is soggy and I am shifting house this week so please do not send any more parcels I hope you understand thank you so much"
+ },
+ {
+  "id": "f106",
+  "today": "Thu 12 Nov",
+  "arrived_fine": {
+   "mango pickle jar": 1,
+   "coconut barfi box": 3
+  },
+  "arrived_spoiled": {
+   "mango pickle jar": 2,
+   "gulab jamun tin": 1,
+   "coconut barfi box": 1
+  },
+  "new_parcel_would_arrive": "Fri 13 Nov",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 695,
+   "refund_spoiled_items": 1340,
+   "refund_everything": 2770
+  },
+  "buyer_history": {
+   "past_orders": 7,
+   "spent_before_in_rupees": 7700
+  },
+  "message": "Hello ji, sorry aapko disturb kar rahi hoon / 3 me se 2 mango pickle jar ke lid loose the, oil aur achar leak ho gaya / 1 me se 1 gulab jamun tin pichak gaya, syrup beh gaya / aur 4 me se 1 coconut barfi box dab gaya hai / bachche bahut wait kar rahe the, unko ye bahut pasand hai 🙏"
+ },
+ {
+  "id": "f107",
+  "today": "Tue 08 Dec",
+  "arrived_fine": {
+   "coconut barfi box": 2,
+   "namkeen pack": 2
+  },
+  "arrived_spoiled": {
+   "coconut barfi box": 1
+  },
+  "new_parcel_would_arrive": "Fri 11 Dec",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 255,
+   "refund_spoiled_items": 360,
+   "refund_everything": 1440
+  },
+  "buyer_history": {
+   "past_orders": 2,
+   "spent_before_in_rupees": 2000
+  },
+  "message": "Hi, 2 coconut barfi box.. sorry, 3 me se 1 box melt hoke dhakkan se chipak gaya hai. Saturday 12 ko griha pravesh hai, mujhe poori ginti chahiye. Namkeen toh main pehle ek aur dukaan se leti thi, par is baar sab aapse hi mangaya."
+ },
+ {
+  "id": "f108",
+  "today": "Tue 01 Dec",
+  "arrived_fine": {
+   "gulab jamun tin": 1
+  },
+  "arrived_spoiled": {
+   "namkeen pack": 1,
+   "gulab jamun tin": 3
+  },
+  "new_parcel_would_arrive": "Sat 05 Dec",
+  "cost_to_seller_in_rupees": {
+   "refuse": 0,
+   "send_again": 590,
+   "refund_spoiled_items": 1020,
+   "refund_everything": 1300
+  },
+  "buyer_history": {
+   "past_orders": 2,
+   "spent_before_in_rupees": 1000
+  },
+  "message": "Good evening, I'm so sorry to bother you. In order 3380 of Rs 1,920, the 1 namkeen pack (1 of 1) is torn and soggy, and 3 of the 4 gulab jamun tins are dented with the syrup leaked out. We have our griha pravesh on Thursday the 3rd and I need the full count. Could you please help?"
+ }
+]

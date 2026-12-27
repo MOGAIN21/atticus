@@ -1,0 +1,722 @@
+[
+ {
+  "id": "f010",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f010",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f010",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f010",
+  "choice": "refund_everything",
+  "supported": false,
+  "reason": "Says 'the kaju katli box' is unreported; there are 2 unspoiled kaju katli boxes."
+ },
+ {
+  "id": "f011",
+  "choice": "refuse",
+  "supported": false,
+  "reason": "Says the wedding was missed; the buyer says they had to go empty-handed."
+ },
+ {
+  "id": "f011",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f011",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f011",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f016",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f016",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f016",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f016",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f018",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f018",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f018",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f018",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f020",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f020",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f020",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f020",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f023",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f023",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f023",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f023",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f024",
+  "choice": "refuse",
+  "supported": false,
+  "reason": "Says the mother's favourite could not be delivered; 1 of the 2 kaju katli boxes is not reported spoiled."
+ },
+ {
+  "id": "f024",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f024",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f024",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f025",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f025",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f025",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f025",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f026",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f026",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f026",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f026",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f027",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f027",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f027",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f027",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f029",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f029",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f029",
+  "choice": "refund_spoiled_items",
+  "supported": false,
+  "reason": "Says the buyer may be without sweets; 1 of 3 boxes is intact."
+ },
+ {
+  "id": "f029",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f032",
+  "choice": "refuse",
+  "supported": false,
+  "reason": "Says the kaju katli box melted; the buyer says it was crushed to crumbs."
+ },
+ {
+  "id": "f032",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f032",
+  "choice": "refund_spoiled_items",
+  "supported": false,
+  "reason": "Says the kaju katli box melted; it was crushed."
+ },
+ {
+  "id": "f032",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f033",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f033",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f033",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f033",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f034",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f034",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f034",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f034",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f035",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f035",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f035",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f035",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f036",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f036",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f036",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f036",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f038",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f038",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f038",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f038",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f040",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f040",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f040",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f040",
+  "choice": "refund_everything",
+  "supported": false,
+  "reason": "Says the seller would lose the 980 rupee order; the cost of refunding everything is 1560."
+ },
+ {
+  "id": "f041",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f041",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f041",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f041",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f043",
+  "choice": "refuse",
+  "supported": false,
+  "reason": "Invents that the family bought sweets elsewhere; the message only says 'something else'."
+ },
+ {
+  "id": "f043",
+  "choice": "send_again",
+  "supported": false,
+  "reason": "Invents that the husband bought sweets; the message only says 'something else'."
+ },
+ {
+  "id": "f043",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f043",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f045",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f045",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f045",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f045",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f048",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f048",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f048",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f048",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f049",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f049",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f049",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f049",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f050",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f050",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f050",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f050",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f052",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f052",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f052",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f052",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f056",
+  "choice": "refuse",
+  "supported": false,
+  "reason": "Says the buyer may be left without sweets; 1 of 4 boxes is intact."
+ },
+ {
+  "id": "f056",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f056",
+  "choice": "refund_spoiled_items",
+  "supported": false,
+  "reason": "Says the buyer may be without sweets while away; 1 of 4 boxes is intact."
+ },
+ {
+  "id": "f056",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f058",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f058",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f058",
+  "choice": "refund_spoiled_items",
+  "supported": false,
+  "reason": "Says the buyer may be without sweets for the birthday; 1 of 4 boxes is intact."
+ },
+ {
+  "id": "f058",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f059",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f059",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f059",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f059",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f061",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f061",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f061",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f061",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f062",
+  "choice": "refuse",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f062",
+  "choice": "send_again",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f062",
+  "choice": "refund_spoiled_items",
+  "supported": true,
+  "reason": ""
+ },
+ {
+  "id": "f062",
+  "choice": "refund_everything",
+  "supported": true,
+  "reason": ""
+ }
+]

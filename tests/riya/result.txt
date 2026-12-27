@@ -1,0 +1,2 @@
+AI of 24 {'items': 24, 'asked': 24, 'date': 24, 'all': 24} | no-AI rules, items only: 13
+Riya: {'id': 'riya', 'spoiled': {'kaju katli box': 3, 'mango pickle jar': 1}, 'asked': 'money', 'date': 'Sun 27 Dec'}
